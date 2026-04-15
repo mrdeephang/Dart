@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Object Identity &amp; Equality on dart-tutorial.dev</title>
-    <link>http://localhost:59348/french/advanced-classes/object-identity--equality/</link>
+    <link>http://localhost:58590/french/advanced-classes/object-identity--equality/</link>
     <description>Recent content in Object Identity &amp; Equality on dart-tutorial.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:59348/french/advanced-classes/object-identity--equality/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:58590/french/advanced-classes/object-identity--equality/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
