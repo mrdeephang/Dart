@@ -1,0 +1,3505 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script
+      src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload"
+      data-no-instant
+      defer
+    ></script>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="generator" content="Hugo 0.147.9" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Why Use Flutter? | Shadocs theme documentation</title>
+
+    <link rel="icon" href="/images/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" rel="preload" type="text/css" href="/css/main.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="/css/external/fontawesome.all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="/css/external/overlay-scrollbars/overlayscrollbars.min.css"
+    />
+    <link rel="stylesheet" type="text/css" href="/css/shortcuts.min.css" />
+  </head>
+  <body onload="browserCompatibility()">
+    <div id="navbarInfo" class="is-hidden modal-container">
+      <div class="modal-content-box modal-text-box">
+        <div class="card modal-title is-radiusless">
+          <div class="card-header"></div>
+        </div>
+        <div class="modal-content-container">
+          <div class="modal-content-block is-block">
+            <div class="columns is-marginless is-multiline is-centered">
+              <div class="column">
+                <a
+                  class="is-itext-link"
+                  href="https://github.com/jgazeau/shadocs"
+                  target="_blank"
+                >
+                  <div>
+                    <i class="fa-brands fa-github fa-2x"></i>
+                    <p>GitHub repository</p>
+                  </div>
+                </a>
+              </div>
+              <div class="column">
+                <a
+                  class="is-itext-link"
+                  href="https://github.com/jgazeau/shadocs/archive/main.zip"
+                  target="_blank"
+                >
+                  <div>
+                    <i class="fa-solid fa-download fa-2x"></i>
+                    <p>Download</p>
+                  </div>
+                </a>
+              </div>
+              <div class="column">
+                <a
+                  class="is-itext-link"
+                  href="https://github.com/jgazeau/shadocs/issues"
+                  target="_blank"
+                >
+                  <div>
+                    <i class="fa-solid fa-circle-info fa-2x"></i>
+                    <p>Report an issue</p>
+                  </div>
+                </a>
+              </div>
+              <div class="column">
+                <a
+                  class="is-itext-link"
+                  href="https://github.com/jgazeau/shadocs/fork"
+                  target="_blank"
+                >
+                  <div>
+                    <i class="fa-solid fa-code-branch fa-2x"></i>
+                    <p>Fork</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+            <p>
+              Website built with
+              <a href="https://gohugo.io/" class="is-pretty-link">Hugo</a>
+
+              (0.147.9)
+            </p>
+            <p>The MIT License (MIT) Copyright © 2020 Jordan GAZEAU</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="navbarShortcuts" class="is-hidden modal-container">
+      <div class="modal-content-box modal-text-box">
+        <div class="card modal-title is-radiusless">
+          <div class="card-header">
+            <p class="card-header-title is-marginless">Keyboard shortcuts</p>
+          </div>
+        </div>
+        <div class="modal-content-container">
+          <div class="modal-content-block">
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>q</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Show current page QR code</p>
+            </div>
+            <div class="modal-content"><kbd>Escape</kbd></div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Close modals</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>i</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Show website information</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>k</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Show shortcuts</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>h</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Go to homepage</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>f</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Find on website</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>m</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Collapse/Uncollapse sidebar</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>t</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">
+                Collapse/Uncollapse table of contents
+              </p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>↑</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Go to the top of the page</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>↓</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Go to the bottom of the page</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>p</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Print current page</p>
+            </div>
+            <div class="modal-content">
+              <kbd>Shift</kbd>
+              <p>+</p>
+              <kbd>1</kbd>
+            </div>
+            <div class="modal-content">
+              <p class="has-text-weight-normal">Display a shortcut example</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="modalContainer" class="is-hidden modal-container">
+      <div id="modal" class="modal-content-box"></div>
+    </div>
+    <nav
+      id="navbar"
+      class="navbar"
+      role="navigation"
+      aria-label="main navigation"
+    >
+      <div id="navbarItemsContainer" class="navbar-brand">
+        <div id="globalLogoContainer" class="is-flex">
+          <a
+            id="globalLogo"
+            class="navbar-item navbar-item-standard is-paddingless"
+            href="/"
+          >
+            <img alt="Homepage" src="/images/logo.png" />
+          </a>
+          <a
+            id="globalTouchLogo"
+            class="navbar-item navbar-item-standard is-paddingless"
+            href="/"
+          >
+            <img alt="Homepage" src="/images/logoTouch.png" />
+          </a>
+        </div>
+        <div id="navbarItems" class="is-flex">
+          <div id="navbarItemsStart" class="is-flex">
+            <div id="searchContainer" class="navbar-item">
+              <div class="control has-icons-left">
+                <span id="searchInput" class="autocomplete">
+                  <input
+                    id="search"
+                    autocomplete="off"
+                    class="input"
+                    type="search"
+                    placeholder="Search"
+                  />
+                </span>
+                <span class="icon is-left">
+                  <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <ul id="searchList" class="is-paddingless is-hidden"></ul>
+              </div>
+            </div>
+          </div>
+          <div id="navbarItemsEnd" class="is-flex is-invisible">
+            <div class="navbar-item">
+              <a id="printButton" class="button navbar-item-standard">
+                <span class="icon-text">Print</span>
+                <span class="icon">
+                  <i class="fa-solid fa-print fa-lg"></i>
+                </span>
+              </a>
+            </div>
+            <div class="navbar-item">
+              <a id="qrCodeButton" class="button navbar-item-standard">
+                <span class="icon-text">QR code</span>
+                <span class="icon">
+                  <i class="fa-solid fa-qrcode fa-lg"></i>
+                </span>
+              </a>
+            </div>
+            <div class="navbar-item">
+              <a
+                id="shortcutsInfo"
+                trigger="navbarShortcuts"
+                class="button navbar-item-standard navbar-trigger"
+                title="Keyboard shortcuts"
+              >
+                <span class="icon-text">Shortcuts</span>
+                <span class="icon">
+                  <i class="fa-solid fa-keyboard fa-lg"></i>
+                </span>
+              </a>
+            </div>
+            <div class="navbar-item">
+              <div id="langsSelectorContainer" class="dropdown is-right">
+                <div class="dropdown-trigger">
+                  <button
+                    id="langsSelector"
+                    class="button navbar-item-standard"
+                    aria-haspopup="true"
+                    aria-controls="dropdown-menu"
+                  >
+                    <span class="icon-text">English</span>
+                    <span class="icon">
+                      <i class="fa-solid fa-globe fa-lg"></i>
+                    </span>
+                  </button>
+                </div>
+                <div id="dropdown-menu-langs" class="dropdown-menu" role="menu">
+                  <div class="dropdown-content is-paddingless">
+                    <div class="dropdown-item is-selected has-text-weight-bold">
+                      English
+                    </div>
+                    <a
+                      href="/fr/introduction-to-flutter/why-use-flutter/"
+                      class="dropdown-item has-text-weight-bold"
+                      >Français</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="navbar-item">
+              <div id="versionsSelectorContainer" class="dropdown is-right">
+                <div class="dropdown-trigger"></div>
+                <div
+                  id="dropdown-menu-versions"
+                  class="dropdown-menu"
+                  role="menu"
+                >
+                  <div class="dropdown-content is-paddingless">
+                    <a
+                      href="https://jgazeau.github.io/shadocs/"
+                      class="dropdown-item has-text-weight-bold"
+                      >latest</a
+                    ><a href="" class="dropdown-item has-text-weight-bold"
+                      >deprecated version</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="navbarExtend" class="navbar-item">
+              <div id="navbarExtendWrapper">
+                <a id="navbarExtendButton" class="button navbar-item-standard">
+                  <span class="icon">
+                    <i class="fa-solid fa-ellipsis fa-lg"></i>
+                  </span>
+                </a>
+                <div id="navbarExtendItemsContainer">
+                  <div id="navbarExtendItemsWrapper">
+                    <div class="navbar-item">
+                      <a
+                        id="printButtonExtend"
+                        class="button navbar-item-standard"
+                      >
+                        <span class="icon-text">Print</span>
+                        <span class="icon">
+                          <i class="fa-solid fa-print fa-lg"></i>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="navbar-item">
+                      <a
+                        id="qrCodeButtonExtend"
+                        class="button navbar-item-standard"
+                      >
+                        <span class="icon-text">QR code</span>
+                        <span class="icon">
+                          <i class="fa-solid fa-qrcode fa-lg"></i>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="navbar-item">
+                      <a
+                        id="shortcutsInfoExtend"
+                        trigger="navbarShortcuts"
+                        class="button navbar-item-standard navbar-trigger"
+                        title="Keyboard shortcuts"
+                      >
+                        <span class="icon-text">Shortcuts</span>
+                        <span class="icon">
+                          <i class="fa-solid fa-keyboard fa-lg"></i>
+                        </span>
+                      </a>
+                    </div>
+                    <div class="navbar-item">
+                      <div
+                        id="langsSelectorContainerExtend"
+                        class="dropdown is-right"
+                      >
+                        <div class="dropdown-trigger">
+                          <button
+                            id="langsSelectorExtend"
+                            class="button navbar-item-standard"
+                            aria-haspopup="true"
+                            aria-controls="dropdown-menu"
+                          >
+                            <span class="icon-text">English</span>
+                            <span class="icon">
+                              <i class="fa-solid fa-globe fa-lg"></i>
+                            </span>
+                          </button>
+                        </div>
+                        <div
+                          id="dropdown-menu-langsExtend"
+                          class="dropdown-menu"
+                          role="menu"
+                        >
+                          <div class="dropdown-content is-paddingless">
+                            <div
+                              class="dropdown-item is-selected has-text-weight-bold"
+                            >
+                              English
+                            </div>
+                            <a
+                              href="/fr/introduction-to-flutter/why-use-flutter/"
+                              class="dropdown-item has-text-weight-bold"
+                              >Français</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="navbar-item">
+                      <div
+                        id="versionsSelectorContainerExtend"
+                        class="dropdown is-right"
+                      >
+                        <div class="dropdown-trigger">
+                          <button
+                            id="versionsSelectorExtend"
+                            class="button navbar-item-standard"
+                            aria-haspopup="true"
+                            aria-controls="dropdown-menu"
+                          ></button>
+                        </div>
+                        <div
+                          id="dropdown-menu-versionsExtend"
+                          class="dropdown-menu"
+                          role="menu"
+                        >
+                          <div class="dropdown-content is-paddingless">
+                            <a
+                              href="https://jgazeau.github.io/shadocs/"
+                              class="dropdown-item has-text-weight-bold"
+                              >latest</a
+                            ><a
+                              href=""
+                              class="dropdown-item has-text-weight-bold"
+                              >deprecated version</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="navbar-item">
+                      <a
+                        id="siteInfoExtend"
+                        trigger="navbarInfo"
+                        class="button navbar-item-standard navbar-trigger"
+                        title="About"
+                      >
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div id="navbarOverlay"></div>
+    <div
+      class="columns is-mobile is-paddingless is-marginless"
+      id="mainContainer"
+    >
+      <div
+        id="sidebarContainer"
+        class="column is-narrow is-paddingless is-marginless"
+      >
+        <div id="sidebarWrapper" class="is-fixed">
+          <div id="sidebar" class="is-marginless">
+            <aside class="menu is-paddingless is-marginless">
+              <ul class="menu-list is-marginless is-paddingless">
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/introduction/" class="card-header-title">
+                      <i class="fa fa-home fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/introduction/"
+                            class="card-header-title"
+                            title="Introduction"
+                          >
+                            <i class="fa fa-home fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">Introduction</p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/install-dart/"
+                                    class="card-header-title"
+                                    title="Installing Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Installing Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/basic-program/"
+                                    class="card-header-title"
+                                    title="Basic  Program"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Basic Program
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/variables/"
+                                    class="card-header-title"
+                                    title="Variables"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Variables
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/datatypes/"
+                                    class="card-header-title"
+                                    title="Data Types"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Data Types
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/classes-and-objects/"
+                                    class="card-header-title"
+                                    title="Classes and Objects"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Classes and Objects
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/comments/"
+                                    class="card-header-title"
+                                    title="Comments"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Comments
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/functions/"
+                                    class="card-header-title"
+                                    title="Functions"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Functions
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction/strings-in-dart/"
+                                    class="card-header-title"
+                                    title="Strings in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Strings in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/dart-collections/" class="card-header-title">
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/dart-collections/"
+                            class="card-header-title"
+                            title="Dart Collections"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Dart Collections
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/-collection-types-and-operations/"
+                                    class="card-header-title"
+                                    title="Collection &amp;  Operations"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Collection &amp; Operations
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/map-entries/"
+                                    class="card-header-title"
+                                    title="Map Entries in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Map Entries in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/iterable-in-dart/"
+                                    class="card-header-title"
+                                    title="Iterable in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Iterable in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/list-and-set-literals/"
+                                    class="card-header-title"
+                                    title="List and Set Literals"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      List and Set Literals
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/lists/"
+                                    class="card-header-title"
+                                    title="List in Dart"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      List in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/sets/"
+                                    class="card-header-title"
+                                    title="Sets in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Sets in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/maps/"
+                                    class="card-header-title"
+                                    title="Maps in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Maps in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/spread-operator-and-collection-if/"
+                                    class="card-header-title"
+                                    title="Spread Operator Collection If"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Spread Operator Collection If
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/where-in-dart/"
+                                    class="card-header-title"
+                                    title="Where in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Where in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/performance-considerations/"
+                                    class="card-header-title"
+                                    title="Performance Considerations "
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Performance Considerations
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-collections/queue-in-dart/"
+                                    class="card-header-title"
+                                    title="Queue in Dart"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Queue in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a
+                      href="/dart-conditions-and-loops/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-1 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/dart-conditions-and-loops/"
+                            class="card-header-title"
+                            title="Dart Conditions and Loops"
+                          >
+                            <i class="fa fa-1 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Dart Conditions and Loops
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-conditions-and-loops/break-and-continue-in-dart/"
+                                    class="card-header-title"
+                                    title="Break and Continue in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Break and Continue in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-conditions-and-loops/conditional-statements/"
+                                    class="card-header-title"
+                                    title="Conditional Statements"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Conditional Statements
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-conditions-and-loops/exception-handling-in-dart/"
+                                    class="card-header-title"
+                                    title="Exception Handling in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Exception Handling in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-conditions-and-loops/loops-in-dart/"
+                                    class="card-header-title"
+                                    title="loop in dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      loop in dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-conditions-and-loops/switch-case-in-dart/"
+                                    class="card-header-title"
+                                    title="switch case in dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      switch case in dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-conditions-and-loops/ternary-operator-in-dart/"
+                                    class="card-header-title"
+                                    title="Ternary Operator in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Ternary Operator in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a
+                      href="/dart--asynchronouse-programming/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-2 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/dart--asynchronouse-programming/"
+                            class="card-header-title"
+                            title=" Dart Asynchronouse Programming"
+                          >
+                            <i class="fa fa-2 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Dart Asynchronouse Programming
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/async-and-await-in-dart/"
+                                    class="card-header-title"
+                                    title="Async and Await in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Async and Await in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/best-practices-for-asynchronous-programming-in-dart/"
+                                    class="card-header-title"
+                                    title="Best Practices for Asynchronous Programming in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Best Practices for Asynchronous
+                                      Programming in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/error-handling-in-asynchronous-dart/"
+                                    class="card-header-title"
+                                    title="Error Handling in Asynchronous Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Error Handling in Asynchronous Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/future-in-dart/"
+                                    class="card-header-title"
+                                    title="Future in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Future in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/handling-concurrent-asynchronous-operations/"
+                                    class="card-header-title"
+                                    title="Handling Concurrent Asynchronous Operations in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Handling Concurrent Asynchronous
+                                      Operations in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/isolates-in-dart/"
+                                    class="card-header-title"
+                                    title="Isolates in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Isolates in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/microtasks-and-event-loops-in-dart/"
+                                    class="card-header-title"
+                                    title="Microtasks and Event Loops in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Microtasks and Event Loops in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/single-subscription-vs.-broadcast-streams/"
+                                    class="card-header-title"
+                                    title="Single Subscription vs. Broadcast Streams in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Single Subscription vs. Broadcast Streams
+                                      in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/stream-in-dart/"
+                                    class="card-header-title"
+                                    title="Streams in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Streams in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart--asynchronouse-programming/using-completer-in-dart/"
+                                    class="card-header-title"
+                                    title="Using Completer in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Using Completer in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/dart-file-handling/" class="card-header-title">
+                      <i class="fa fa-4 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/dart-file-handling/"
+                            class="card-header-title"
+                            title="Dart File Handling"
+                          >
+                            <i class="fa fa-4 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Dart File Handling
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/reading-files/"
+                                    class="card-header-title"
+                                    title="Reading Files in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Reading Files in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/writing-files/"
+                                    class="card-header-title"
+                                    title="Writing Files in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Writing Files in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/deleting-files/"
+                                    class="card-header-title"
+                                    title="Deleting Files in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Deleting Files in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/file-existence-check/"
+                                    class="card-header-title"
+                                    title="File Existence Check "
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      File Existence Check
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/file-attributes/"
+                                    class="card-header-title"
+                                    title="File Attributes in Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      File Attributes in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/directory-handling/"
+                                    class="card-header-title"
+                                    title="Directory Handling In Dart"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Directory Handling In Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/file-path-manipulation/"
+                                    class="card-header-title"
+                                    title="File Path Manipulation "
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      File Path Manipulation
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/asynchronous-file-operations/"
+                                    class="card-header-title"
+                                    title="Asynchronous File Operations"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Asynchronous File Operations
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/error-handling/"
+                                    class="card-header-title"
+                                    title="Error Handling "
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Error Handling
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-file-handling/file-system-access/"
+                                    class="card-header-title"
+                                    title="File System Access"
+                                  >
+                                    <i
+                                      class="fa-solid fa-turn-up fa-rotate-90 fa-xs"
+                                    ></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      File System Access
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header is-single-link">
+                    <a href="/functions-in-dart/" class="card-header-title">
+                      <i class="fa fa-5 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li class="is-marginless">
+                      <div class="card">
+                        <div class="card-header is-single-link">
+                          <a
+                            href="/functions-in-dart/"
+                            class="card-header-title"
+                            title="Function in Dart"
+                          >
+                            <i class="fa fa-5 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Function in Dart
+                            </p></a
+                          >
+                        </div>
+                      </div>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header is-single-link">
+                    <a href="/null-safety-in-dart/" class="card-header-title">
+                      <i class="fa fa-7 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li class="is-marginless">
+                      <div class="card">
+                        <div class="card-header is-single-link">
+                          <a
+                            href="/null-safety-in-dart/"
+                            class="card-header-title"
+                            title="Null Safety in Dart"
+                          >
+                            <i class="fa fa-7 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Null Safety in Dart
+                            </p></a
+                          >
+                        </div>
+                      </div>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/advanced-classes/" class="card-header-title">
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/advanced-classes/"
+                            class="card-header-title"
+                            title="Advanced Classes"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Advanced Classes
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/inheritance/_index-/"
+                                    class="card-header-title"
+                                    title="Inheritance"
+                                  >
+                                    <i class="fa fa-1"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Inheritance
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/object-identity--equality/"
+                                    class="card-header-title"
+                                    title="Object Identity &amp; Equality"
+                                  >
+                                    <i class="fa fa-2"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Object Identity &amp; Equality
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/abstract-classes/_index-/"
+                                    class="card-header-title"
+                                    title="Abstract Classes"
+                                  >
+                                    <i class="fa fa-3"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Abstract Classes
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/sealed-classes/"
+                                    class="card-header-title"
+                                    title="Sealed Classes"
+                                  >
+                                    <i class="fa fa-4"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Sealed Classes
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/interface-classes-new-feature/"
+                                    class="card-header-title"
+                                    title="Interface Classes"
+                                  >
+                                    <i class="fa fa-5"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Interface Classes
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/generics/"
+                                    class="card-header-title"
+                                    title="Generics"
+                                  >
+                                    <i class="fa fa-7"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Generics
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/enums/"
+                                    class="card-header-title"
+                                    title="Enums"
+                                  >
+                                    <i class="fa fa-8"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">Enums</p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/interfaces-implicit-class-contracts/"
+                                    class="card-header-title"
+                                    title="Implicit Interfaces"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Implicit Interfaces
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/mixins/"
+                                    class="card-header-title"
+                                    title="Mixins"
+                                  >
+                                    <i class="fa fa-9"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">Mixins</p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/extension-methods/"
+                                    class="card-header-title"
+                                    title="Extension Methods"
+                                  >
+                                    <i class="fa fa-10"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Extension Methods
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/factory-constructors/"
+                                    class="card-header-title"
+                                    title="Factory Constructors"
+                                  >
+                                    <i class="fa fa-11"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Factory Constructors
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/advanced-classes/const-constructors/_index-/"
+                                    class="card-header-title"
+                                    title="Const Constructors"
+                                  >
+                                    <i class="fa fa-12"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Const Constructors
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/polymorphism/" class="card-header-title">
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/polymorphism/"
+                            class="card-header-title"
+                            title="Polymorphism in Dart"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Polymorphism in Dart
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/polymorphism/compile-time-vs-runtime-polymorphism/"
+                                    class="card-header-title"
+                                    title="Compile-time vs Runtime Polymorphism"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Compile-time vs Runtime Polymorphism
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/polymorphism/interface-based-polymorphism/"
+                                    class="card-header-title"
+                                    title="Interface-based Polymorphism"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Interface-based Polymorphism
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/polymorphism/overriding-and-dynamic-dispatch/"
+                                    class="card-header-title"
+                                    title="Overriding and Dynamic Dispatch"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Overriding and Dynamic Dispatch
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/polymorphism/covariant-and-contravariant-types/"
+                                    class="card-header-title"
+                                    title="Covariant and Contravariant Types"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Covariant and Contravariant Types
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a
+                      href="/libraries-and-packages/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/libraries-and-packages/"
+                            class="card-header-title"
+                            title="Libraries and Packages"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Libraries and Packages
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/libraries-and-packages/importing-dart-libraries/"
+                                    class="card-header-title"
+                                    title="Importing Dart Libraries"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Importing Dart Libraries
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/libraries-and-packages/import-aliases/"
+                                    class="card-header-title"
+                                    title="Import Aliases"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Import Aliases
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/libraries-and-packages/show-and-hide-keywords/"
+                                    class="card-header-title"
+                                    title="show and hide Keywords"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      show and hide Keywords
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/libraries-and-packages/custom-libraries/"
+                                    class="card-header-title"
+                                    title="Custom Libraries"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Custom Libraries
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/libraries-and-packages/packages-from-pub.dev/"
+                                    class="card-header-title"
+                                    title="Packages from pub.dev"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Packages from pub.dev
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/libraries-and-packages/creating-and-publishing-packages/"
+                                    class="card-header-title"
+                                    title="Creating and Publishing Packages"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Creating and Publishing Packages
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a
+                      href="/access-modifier-in-dart-classes/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/access-modifier-in-dart-classes/"
+                            class="card-header-title"
+                            title="Access Modifiers in Dart"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Access Modifiers in Dart
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/access-modifier-in-dart-classes/public-and-private-_/"
+                                    class="card-header-title"
+                                    title="Public and Private Members"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Public and Private Members
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/access-modifier-in-dart-classes/file-level-privacy/"
+                                    class="card-header-title"
+                                    title="File-level Privacy"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      File-level Privacy
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/access-modifier-in-dart-classes/privacy-across-libraries/"
+                                    class="card-header-title"
+                                    title="Cross-library Privacy"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Cross-library Privacy
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/access-modifier-in-dart-classes/best-practices/"
+                                    class="card-header-title"
+                                    title="Best Practices"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Best Practices
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/getters-and-setters/" class="card-header-title">
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/getters-and-setters/"
+                            class="card-header-title"
+                            title="Getters and Setters"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Getters and Setters
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/getters-and-setters/default-getters-and-setters/"
+                                    class="card-header-title"
+                                    title="Default Getters and Setters"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Default Getters and Setters
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/getters-and-setters/custom-getters-and-setters/"
+                                    class="card-header-title"
+                                    title="Custom Getters and Setters"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Custom Getters and Setters
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/getters-and-setters/lazy-getters/"
+                                    class="card-header-title"
+                                    title="Lazy Getters"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Lazy Getters
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/getters-and-setters/use-with-private-variables/"
+                                    class="card-header-title"
+                                    title="Use with Private Variables"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Use with Private Variables
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/getters-and-setters/best-practices/"
+                                    class="card-header-title"
+                                    title="Best Practices"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Best Practices
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/static-members/" class="card-header-title">
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/static-members/"
+                            class="card-header-title"
+                            title="Static Members"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">Static Members</p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/static-members/static-variables/"
+                                    class="card-header-title"
+                                    title="Static Variables"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Static Variables
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/static-members/static-methods/"
+                                    class="card-header-title"
+                                    title="Static Methods"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Static Methods
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/static-members/static-blocks-initializer-logic/"
+                                    class="card-header-title"
+                                    title="Static Initialization"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Static Initialization
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/static-members/accessing-static-members/"
+                                    class="card-header-title"
+                                    title="Accessing Static Members"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Accessing Static Members
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a href="/new-features/" class="card-header-title">
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/new-features/"
+                            class="card-header-title"
+                            title="Dart Records"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">Dart Records</p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/new-features/advanced-record-usage/"
+                                    class="card-header-title"
+                                    title="Advanced Record Usage"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Advanced Record Usage
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/new-features/named-records/"
+                                    class="card-header-title"
+                                    title="Named Records"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Named Records
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/new-features/pattern-matching-with-records/"
+                                    class="card-header-title"
+                                    title="Pattern Matching with Records"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Pattern Matching with Records
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/new-features/record-decomposition/"
+                                    class="card-header-title"
+                                    title="Record Decomposition"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Record Decomposition
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/new-features/record-syntax/"
+                                    class="card-header-title"
+                                    title="Record Syntax"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Record Syntax
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a
+                      href="/memory-management--performance/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/memory-management--performance/"
+                            class="card-header-title"
+                            title="Memory Management &amp; Performance"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Memory Management &amp; Performance
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/memory-management--performance/garbage-collection-in-dart/"
+                                    class="card-header-title"
+                                    title="Garbage Collection in Dart"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Garbage Collection in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/memory-management--performance/const-objects-and-compile-time-constants/"
+                                    class="card-header-title"
+                                    title="Const Objects and Compile-Time Constants"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Const Objects and Compile-Time Constants
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/memory-management--performance/performance-profiling-basics/"
+                                    class="card-header-title"
+                                    title="Benchmarking and Optimization Tips"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Benchmarking and Optimization Tips
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/memory-management--performance/benchmarking-and-optimization-tips/"
+                                    class="card-header-title"
+                                    title="Benchmarking and Optimization Tips"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Benchmarking and Optimization Tips
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon">
+                  <div class="card-header">
+                    <a
+                      href="/dart-dev-tools--debugging/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-entries-expandable is-entries-shrinked"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/dart-dev-tools--debugging/"
+                            class="card-header-title"
+                            title="Dart Dev Tools &amp; Debugging"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Dart Dev Tools &amp; Debugging
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-shrinked"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-dev-tools--debugging/debugging-with-breakpoints/"
+                                    class="card-header-title"
+                                    title="Debugging with Breakpoints"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Debugging with Breakpoints
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-dev-tools--debugging/using-dart-devtools/"
+                                    class="card-header-title"
+                                    title="Debugging with Breakpoints"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Debugging with Breakpoints
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-dev-tools--debugging/linting-and-formatting/"
+                                    class="card-header-title"
+                                    title="Linting and Formatting"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Linting and Formatting
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/dart-dev-tools--debugging/logging/"
+                                    class="card-header-title"
+                                    title="Logging in Dart"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Logging in Dart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+                <div class="card is-fs-expandable-icon is-sidebar-active">
+                  <div class="card-header">
+                    <a
+                      href="/introduction-to-flutter/"
+                      class="card-header-title"
+                    >
+                      <i class="fa fa-0 fa-lg"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="is-expandable">
+                  <div class="is-sidebar-list-wrapper">
+                    <li
+                      class="is-marginless is-tree-active is-entries-expandable is-entries-expanded"
+                    >
+                      <div class="card">
+                        <div class="card-header">
+                          <a
+                            href="/introduction-to-flutter/"
+                            class="card-header-title"
+                            title="Introduction to Flutter"
+                          >
+                            <i class="fa fa-0 fa-lg"></i>
+                            <p class="pt-0 pb-0 pr-2 pl-1">
+                              Introduction to Flutter
+                            </p></a
+                          ><a
+                            class="card-header-icon is-icon-expandable is-paddingless is-icon-expanded"
+                          >
+                            <span class="icon"></span>
+                          </a>
+                        </div>
+                      </div>
+                      <ul class="is-marginless is-tree-active">
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/what-is-flutter/"
+                                    class="card-header-title"
+                                    title="What is Flutter?"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      What is Flutter?
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div
+                                class="card is-sidebar-active"
+                                id="sidebarActiveEntry"
+                              >
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/why-use-flutter/"
+                                    class="card-header-title"
+                                    title="Why Use Flutter?"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Why Use Flutter?
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/installing-flutter-sdk/"
+                                    class="card-header-title"
+                                    title="Installing Flutter SDK"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Installing Flutter SDK
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/setting-up-development-environment/"
+                                    class="card-header-title"
+                                    title="Setting Up Development Environment"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Setting Up Development Environment
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/creating-a-new-flutter-project/"
+                                    class="card-header-title"
+                                    title="Creating a New Flutter Project"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Creating a New Flutter Project
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/understanding-flutter-project-structure/"
+                                    class="card-header-title"
+                                    title="Understanding Flutter Project Structure"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Understanding Flutter Project Structure
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/running-your-first-flutter-app/"
+                                    class="card-header-title"
+                                    title="Running Your First Flutter App"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Running Your First Flutter App
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                        <div class="">
+                          <div class="">
+                            <li class="is-marginless">
+                              <div class="card">
+                                <div class="card-header is-single-link">
+                                  <a
+                                    href="/introduction-to-flutter/-hot-reload-vs-hot-restart/"
+                                    class="card-header-title"
+                                    title="Hot Reload vs Hot Restart"
+                                  >
+                                    <i class="fa fa-6"></i>
+                                    <p class="pt-0 pb-0 pr-2 pl-0">
+                                      Hot Reload vs Hot Restart
+                                    </p></a
+                                  >
+                                </div>
+                              </div>
+                            </li>
+                          </div>
+                        </div>
+                      </ul>
+                    </li>
+                  </div>
+                </div>
+              </ul>
+            </aside>
+          </div>
+          <div id="sidebarCollapsible" class="is-marginless">
+            <div class="card is-uncollapse-action">
+              <div
+                id="sidebarUncollapse"
+                class="card-header is-single-link"
+                title="Collapse/Uncollapse sidebar"
+              >
+                <a class="card-header-title">
+                  <i class="fa-solid fa-angles-right fa-lg"></i>
+                </a>
+              </div>
+            </div>
+            <div class="card is-collapse-action">
+              <div
+                id="sidebarCollapse"
+                class="card-header is-single-link"
+                title="Collapse/Uncollapse sidebar"
+              >
+                <a class="card-header-title">
+                  <i class="fa-solid fa-angles-left fa-lg"></i>
+                  <p>Collapse sidebar</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        id="sidebarMobileWrapper"
+        class="column is-narrow is-hidden-desktop"
+      ></div>
+      <div
+        class="columns is-mobile is-marginless is-scroll-smooth has-toc"
+        id="contentContainer"
+      >
+        <div class="column" id="content">
+          <div id="contentTitle">Why Use Flutter?</div>
+          <h3 id="why-use-flutter">
+            Why Use Flutter?<a href="#why-use-flutter" class="anchor">#</a>
+          </h3>
+          <h4 id="about">About<a href="#about" class="anchor">#</a></h4>
+          <ul>
+            <li>
+              <strong>Flutter</strong> offers unique advantages for
+              cross-platform development
+            </li>
+            <li>Combines native performance with developer productivity</li>
+            <li>Backed by Google with strong community support</li>
+            <li>Growing adoption in enterprise applications</li>
+          </ul>
+          <h4 id="main-topics">
+            Main Topics<a href="#main-topics" class="anchor">#</a>
+          </h4>
+          <ol>
+            <li>
+              <p><strong>Single Codebase</strong></p>
+              <ul>
+                <li>
+                  <strong>Definition</strong>: Develop once, deploy everywhere
+                </li>
+                <li>
+                  <strong>Example</strong>:
+                  <div class="highlight">
+                    <pre
+                      tabindex="0"
+                      style="
+                        color: #f8f8f2;
+                        background-color: #272822;
+                        -moz-tab-size: 4;
+                        -o-tab-size: 4;
+                        tab-size: 4;
+                      "
+                    ><code class="language-dart" data-lang="dart"><span style="display:flex;"><span><span style="color:#75715e">// Same code compiles to:
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - iOS (ARM64)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - Android (ARM/x86)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - Web (JavaScript)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - Windows/macOS/Linux
+</span></span></span></code></pre>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <p><strong>Native Performance</strong></p>
+              <ul>
+                <li><strong>Definition</strong>: No JavaScript bridge</li>
+                <li>
+                  <strong>Example</strong>:
+                  <div class="highlight">
+                    <pre
+                      tabindex="0"
+                      style="
+                        color: #f8f8f2;
+                        background-color: #272822;
+                        -moz-tab-size: 4;
+                        -o-tab-size: 4;
+                        tab-size: 4;
+                      "
+                    ><code class="language-dart" data-lang="dart"><span style="display:flex;"><span><span style="color:#75715e">// Compiled to native machine code
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// 60fps performance
+</span></span></span></code></pre>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <p><strong>Hot Reload</strong></p>
+              <ul>
+                <li><strong>Definition</strong>: Instant UI updates</li>
+                <li>
+                  <strong>Example</strong>:
+                  <div class="highlight">
+                    <pre
+                      tabindex="0"
+                      style="
+                        color: #f8f8f2;
+                        background-color: #272822;
+                        -moz-tab-size: 4;
+                        -o-tab-size: 4;
+                        tab-size: 4;
+                      "
+                    ><code class="language-dart" data-lang="dart"><span style="display:flex;"><span><span style="color:#75715e">// Edit code → See changes in &lt;1s
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// Preserves app state
+</span></span></span></code></pre>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <p><strong>Widget Ecosystem</strong></p>
+              <ul>
+                <li><strong>Definition</strong>: 2000+ ready-to-use widgets</li>
+                <li>
+                  <strong>Example</strong>:
+                  <div class="highlight">
+                    <pre
+                      tabindex="0"
+                      style="
+                        color: #f8f8f2;
+                        background-color: #272822;
+                        -moz-tab-size: 4;
+                        -o-tab-size: 4;
+                        tab-size: 4;
+                      "
+                    ><code class="language-dart" data-lang="dart"><span style="display:flex;"><span>MaterialApp(
+</span></span><span style="display:flex;"><span>  home: Scaffold(
+</span></span><span style="display:flex;"><span>    appBar: AppBar(title: Text(<span style="color:#e6db74">&#39;Ready Widgets&#39;</span>)),
+</span></span><span style="display:flex;"><span>  ),
+</span></span><span style="display:flex;"><span>)
+</span></span></code></pre>
+                  </div>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <p><strong>Community &amp; Ecosystem</strong></p>
+              <ul>
+                <li><strong>Definition</strong>: Growing package repository</li>
+                <li>
+                  <strong>Example</strong>:
+                  <div class="highlight">
+                    <pre
+                      tabindex="0"
+                      style="
+                        color: #f8f8f2;
+                        background-color: #272822;
+                        -moz-tab-size: 4;
+                        -o-tab-size: 4;
+                        tab-size: 4;
+                      "
+                    ><code class="language-dart" data-lang="dart"><span style="display:flex;"><span><span style="color:#75715e">// 25,000+ packages on pub.dev
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// Firebase, GraphQL, BLoC etc.
+</span></span></span></code></pre>
+                  </div>
+                </li>
+              </ul>
+            </li>
+          </ol>
+          <h4 id="how-to-use">
+            How to Use<a href="#how-to-use" class="anchor">#</a>
+          </h4>
+          <ul>
+            <li><strong>Startup</strong>: Ideal for MVP development</li>
+            <li><strong>Enterprise</strong>: Large codebase sharing</li>
+            <li><strong>UI-heavy</strong>: Custom designs</li>
+            <li><strong>Existing</strong>: Add to native apps</li>
+          </ul>
+          <h4 id="how-it-works">
+            How It Works<a href="#how-it-works" class="anchor">#</a>
+          </h4>
+          <ol>
+            <li><strong>Dart Compilation</strong>: Native binaries</li>
+            <li><strong>Skia Engine</strong>: Direct canvas drawing</li>
+            <li><strong>Platform Channels</strong>: Native interop</li>
+            <li><strong>Widget Rendering</strong>: Efficient diffs</li>
+          </ol>
+          <p><strong>Example Business Case:</strong></p>
+          <div class="highlight">
+            <pre
+              tabindex="0"
+              style="
+                color: #f8f8f2;
+                background-color: #272822;
+                -moz-tab-size: 4;
+                -o-tab-size: 4;
+                tab-size: 4;
+              "
+            ><code class="language-dart" data-lang="dart"><span style="display:flex;"><span><span style="color:#75715e">// One team maintains:
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - Mobile app (iOS/Android)
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - Web admin panel
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e">// - Desktop dashboard
+</span></span></span></code></pre>
+          </div>
+          <h3 id="conclusion">
+            Conclusion<a href="#conclusion" class="anchor">#</a>
+          </h3>
+          <blockquote>
+            <p>
+              Flutter provides the best combination of development velocity and
+              runtime performance for cross-platform applications. Its
+              single-codebase approach, hot reload capability, and rich widget
+              library enable teams to build beautiful, native-quality
+              applications in record time across multiple platforms.
+            </p>
+          </blockquote>
+        </div>
+        <div class="column is-sticky is-paddingless" id="tocWrapper">
+          <div class="is-paddingless" id="tocContainer">
+            <div class="toc-header">
+              <h6 class="toc-title is-marginless">On this page:</h6>
+              <i
+                title="Back to top"
+                id="tocBackToTop"
+                class="fa-solid fa-circle-arrow-up"
+              ></i>
+            </div>
+            <div id="tocContent">
+              <div id="toc">
+                <nav id="TableOfContents">
+                  <ul>
+                    <li>
+                      <ul>
+                        <li>
+                          <ul>
+                            <li>
+                              <a href="#why-use-flutter">Why Use Flutter?</a>
+                              <ul>
+                                <li><a href="#about">About</a></li>
+                                <li><a href="#main-topics">Main Topics</a></li>
+                                <li><a href="#how-to-use">How to Use</a></li>
+                                <li>
+                                  <a href="#how-it-works">How It Works</a>
+                                </li>
+                              </ul>
+                            </li>
+                            <li><a href="#conclusion">Conclusion</a></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+              <div id="taxonomies">
+                <div class="taxonomy-wrapper"></div>
+                <div class="taxonomy-wrapper"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="is-paddingless"
+            id="tocCollapsible"
+            title="Collapse/Uncollapse table of contents"
+          >
+            <i class="fa-solid fa-angles-right fa-lg"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript">
+      const baseUrl = new URL("", "http:\/\/localhost:1313\/").href;
+      const codeCopyBefore = "Copy to clipboard";
+      const codeCopyAfter = "Copied to clipboard";
+      const svgDownloadLabel = "Download as SVG";
+      const helperLoadingLabel = "Loading";
+      const searchNoResults = "No result found";
+      const introNextLabel = "Next";
+      const introPrevLabel = "Previous";
+      const introSkipLabel = "✗";
+      const introDoneLabel = "Done";
+      const printLabel = "Print current page";
+      const qrCodeLabel = "Show current page QR code";
+      const naCommonLabel = "Not available";
+      const jsoneditorValidateError = "Form error";
+    </script>
+    <script type="module" src="/js/theme/modules/const.min.js"></script>
+    <script type="module" src="/js/theme/modules/helpers.min.js"></script>
+    <script type="module" src="/js/theme/modules/helpersGlobal.min.js"></script>
+    <script type="module" src="/js/theme/init.min.js"></script>
+    <script type="module" src="/js/theme/navbar.min.js"></script>
+    <script type="module" src="/js/theme/print.min.js"></script>
+    <script type="module" src="/js/theme/qrcode.min.js"></script>
+    <script type="module" src="/js/theme/search.min.js"></script>
+    <script type="module" src="/js/theme/shortcuts.min.js"></script>
+    <script type="module" src="/js/theme/sidebar.min.js"></script>
+    <script type="module" src="/js/theme/toc.min.js"></script>
+    <script type="module" src="/js/jsoneditor.min.js"></script>
+    <script type="module" src="/js/shortcuts.min.js"></script>
+    <script
+      type="text/javascript"
+      src="/js/theme/browserCompatibility.min.js"
+    ></script>
+    <script
+      type="text/javascript"
+      src="/js/external/flexsearch/flexsearch.bundle.min.js"
+    ></script>
+    <script
+      type="text/javascript"
+      src="/js/external/qrious/qrious.min.js"
+    ></script>
+    <script
+      type="text/javascript"
+      src="/js/external/overlay-scrollbars/overlayscrollbars.min.js"
+    ></script>
+  </body>
+</html>

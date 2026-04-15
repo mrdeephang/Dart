@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>switch case in dart on Shadocs theme documentation</title>
+    <link>http://localhost:1313/dart-conditions-and-loops/switch-case-in-dart/</link>
+    <description>Recent content in switch case in dart on Shadocs theme documentation</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <copyright>The MIT License (MIT) Copyright © 2020 Jordan GAZEAU</copyright>
+    <atom:link href="http://localhost:1313/dart-conditions-and-loops/switch-case-in-dart/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>

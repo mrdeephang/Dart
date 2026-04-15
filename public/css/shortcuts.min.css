@@ -1,0 +1,12 @@
+.shortcut-example{box-shadow:0 0 0 .25rem steelblue;background-color:#fff;max-width:50vw;padding:1rem}.shortcut-example::first-letter{padding-right:.25rem;color:#4682b4;font-weight:700;font-size:3rem;float:left}
+
+/* Sidebar section numbering (override theme numeric icons). */
+#sidebar .menu-list{counter-reset:shadocs-section}
+#sidebar i.fa.fa-0,#sidebar i.fa.fa-1,#sidebar i.fa.fa-2,#sidebar i.fa.fa-3,#sidebar i.fa.fa-4,#sidebar i.fa.fa-5,#sidebar i.fa.fa-6,#sidebar i.fa.fa-7,#sidebar i.fa.fa-8,#sidebar i.fa.fa-9{display:inline-flex!important;align-items:center;justify-content:center;width:1.45rem;min-width:1.45rem;height:1.45rem;margin-right:.5rem;border-radius:.25rem;font-weight:700;font-size:.95rem;line-height:1;color:#fff;background:#485fc7}
+#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-0,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-1,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-2,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-3,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-4,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-5,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-6,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-7,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-8,#sidebar .is-expandable .is-sidebar-list-wrapper>li>.card .card-header-title>i.fa.fa-9{counter-increment:shadocs-section}
+#sidebar i.fa.fa-0::before,#sidebar i.fa.fa-1::before,#sidebar i.fa.fa-2::before,#sidebar i.fa.fa-3::before,#sidebar i.fa.fa-4::before,#sidebar i.fa.fa-5::before,#sidebar i.fa.fa-6::before,#sidebar i.fa.fa-7::before,#sidebar i.fa.fa-8::before,#sidebar i.fa.fa-9::before{content:counter(shadocs-section)!important;font-family:inherit!important}
+
+/* Make header logos visibly larger. */
+#globalLogo img{height:2.4rem;max-height:none}
+#globalTouchLogo img{height:2rem;max-height:none}
+

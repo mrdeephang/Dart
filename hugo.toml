@@ -1,0 +1,3 @@
+baseURL = 'https://dart-tutorial.dev/'
+languageCode = 'en-us'
+title = 'dart-tutorial.dev'
