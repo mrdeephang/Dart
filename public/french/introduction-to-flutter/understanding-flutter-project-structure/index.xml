@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Understanding Flutter Project Structure on dart-tutorial.dev</title>
-    <link>http://localhost:1313/french/introduction-to-flutter/understanding-flutter-project-structure/</link>
+    <link>http://localhost:59348/french/introduction-to-flutter/understanding-flutter-project-structure/</link>
     <description>Recent content in Understanding Flutter Project Structure on dart-tutorial.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/french/introduction-to-flutter/understanding-flutter-project-structure/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:59348/french/introduction-to-flutter/understanding-flutter-project-structure/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

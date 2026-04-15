@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Dart Collections on dart-tutorial.dev</title>
-    <link>http://localhost:1313/french/dart-collections/</link>
+    <link>http://localhost:59348/french/dart-collections/</link>
     <description>Recent content in Dart Collections on dart-tutorial.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/french/dart-collections/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:59348/french/dart-collections/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
