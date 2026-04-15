@@ -18,7 +18,8 @@
 }
 
 /* Main Topics (Top Level) - Show plain numbers without boxes */
-#sidebar .is-sidebar-list-wrapper > li > .card .card-header-title > i.fa:is(.fa-0, .fa-1, .fa-2, .fa-3, .fa-4, .fa-5, .fa-6, .fa-7, .fa-8, .fa-9) {
+/* Targets both expanded sidebar entries and the collapsed icons shown on mobile/narrow view */
+#sidebar :is(.is-fs-expandable-icon, .is-sidebar-list-wrapper > li > .card) .card-header-title > i.fa:not(.fa-home) {
   counter-increment: shadocs-section;
   display: inline-flex !important;
   background: transparent !important;
@@ -31,12 +32,13 @@
   font-weight: 700 !important;
 }
 
-#sidebar .is-sidebar-list-wrapper > li > .card .card-header-title > i.fa:is(.fa-0, .fa-1, .fa-2, .fa-3, .fa-4, .fa-5, .fa-6, .fa-7, .fa-8, .fa-9)::before {
+#sidebar :is(.is-fs-expandable-icon, .is-sidebar-list-wrapper > li > .card) .card-header-title > i.fa:not(.fa-home)::before {
   content: counter(shadocs-section) !important;
 }
 
 /* Sub Topics (Nested Level) - Show only arrows */
-#sidebar .is-sidebar-list-wrapper li ul i.fa:is(.fa-0, .fa-1, .fa-2, .fa-3, .fa-4, .fa-5, .fa-6, .fa-7, .fa-8, .fa-9) {
+/* Generalize to any icon in sub-lists to ensure "↳" is shown consistently */
+#sidebar .is-sidebar-list-wrapper li ul i.fa:not(.fa-turn-up) {
   display: inline-flex !important;
   background: transparent !important;
   color: #aaa !important;
@@ -47,7 +49,7 @@
   border-radius: 0 !important;
 }
 
-#sidebar .is-sidebar-list-wrapper li ul i.fa:is(.fa-0, .fa-1, .fa-2, .fa-3, .fa-4, .fa-5, .fa-6, .fa-7, .fa-8, .fa-9)::before {
+#sidebar .is-sidebar-list-wrapper li ul i.fa:not(.fa-turn-up)::before {
   content: "↳" !important;
   font-size: 1.1rem !important;
 }
