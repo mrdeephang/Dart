@@ -61,3 +61,71 @@
 #globalLogo {
   display: flex !important;
 }
+
+/* --- DartRun Feature Styles --- */
+.dart-run-container {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  margin-bottom: 2rem;
+}
+
+.dart-run-container:hover {
+  transform: translateY(-2px);
+}
+
+.dart-run-button {
+  position: absolute !important;
+  top: 10px !important;
+  right: 10px !important;
+  z-index: 20 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%) !important;
+  color: white !important;
+  border: none !important;
+  padding: 6px 14px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  cursor: pointer !important;
+  box-shadow: 0 4px 10px rgba(0, 114, 255, 0.3) !important;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.dart-run-button:hover {
+  transform: scale(1.08) !important;
+  box-shadow: 0 6px 15px rgba(0, 114, 255, 0.5) !important;
+  background: linear-gradient(135deg, #00d4ff 0%, #0082ff 100%) !important;
+}
+
+.dart-run-button:active {
+  transform: scale(0.95) !important;
+}
+
+.dart-run-button i {
+  font-size: 11px !important;
+}
+
+.dartpad-iframe {
+  width: 100% !important;
+  height: 500px !important;
+  border: none !important;
+  margin-top: 5px !important;
+  border-radius: 0 0 8px 8px !important;
+  background: #1e1e1e !important;
+  animation: fadeIn 0.5s ease-out !important;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.dart-run-code pre, .dart-run-container .highlight pre {
+  margin: 0 !important;
+  border-radius: 8px !important;
+}

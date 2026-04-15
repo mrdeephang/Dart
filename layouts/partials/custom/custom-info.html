@@ -56,6 +56,104 @@
   {{- with .GitInfo -}}
     {{- printf "%s (%s)" $.Site.Copyright .AbbreviatedHash -}}
   {{- else -}}
-    {{- .Site.Copyright -}}
   {{- end -}}
 </p>
+
+<!-- DartRun Feature Injection -->
+<style>
+  .dart-run-container {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    margin: 1.5rem 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .dart-run-button {
+    position: absolute !important;
+    top: 12px !important;
+    right: 12px !important;
+    z-index: 50 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    background: linear-gradient(135deg, #00c6ff 0%, #0072ff 100%) !important;
+    color: white !important;
+    border: none !important;
+    padding: 8px 16px !important;
+    border-radius: 30px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    cursor: pointer !important;
+    box-shadow: 0 4px 12px rgba(0, 114, 255, 0.4) !important;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+  }
+  .dart-run-button:hover {
+    transform: scale(1.05) !important;
+    box-shadow: 0 6px 18px rgba(0, 114, 255, 0.6) !important;
+    filter: brightness(1.1) !important;
+  }
+  .dartpad-iframe {
+    width: 100% !important;
+    height: 500px !important;
+    border: none !important;
+    background: #1e1e1e !important;
+  }
+  .highlight pre { margin: 0 !important; }
+</style>
+
+<script>
+  (function() {
+    function initDartRun() {
+      console.log("DartRun: Scanning for code blocks...");
+      const codeBlocks = document.querySelectorAll('pre code.language-dart');
+      
+      codeBlocks.forEach((codeBlock) => {
+        if (codeBlock.dataset.dartRunLoaded) return;
+        codeBlock.dataset.dartRunLoaded = "true";
+
+        const container = document.createElement('div');
+        container.className = 'dart-run-container';
+        
+        const wrapper = codeBlock.closest('.highlight') || codeBlock.closest('pre');
+        if (!wrapper) return;
+
+        wrapper.parentNode.insertBefore(container, wrapper);
+        container.appendChild(wrapper);
+
+        const btn = document.createElement('button');
+        btn.className = 'dart-run-button';
+        btn.innerHTML = '<span><i class="fa-solid fa-play"></i> Run Code</span>';
+        
+        btn.onclick = function() {
+          const code = codeBlock.innerText.trim();
+          const iframe = document.createElement('iframe');
+          const encodedCode = encodeURIComponent(code);
+          iframe.src = `https://dartpad.dev/embed-inline.html?code=${encodedCode}&theme=dark`;
+          iframe.className = 'dartpad-iframe';
+          
+          btn.innerHTML = '<span><i class="fa-solid fa-spinner fa-spin"></i> Loading...</span>';
+          btn.disabled = true;
+          btn.style.opacity = '0.5';
+          
+          iframe.onload = () => { btn.style.display = 'none'; };
+          container.appendChild(iframe);
+        };
+        
+        container.appendChild(btn);
+      });
+    }
+
+    // Try multiple triggers to ensure it runs
+    if (document.readyState === 'complete') {
+      initDartRun();
+    } else {
+      window.addEventListener('load', initDartRun);
+      document.addEventListener('DOMContentLoaded', initDartRun);
+    }
+    // Periodic check for dynamic content or slow renders
+    setTimeout(initDartRun, 1000);
+    setTimeout(initDartRun, 3000);
+  })();
+</script>
