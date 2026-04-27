@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Installing Flutter SDK on dart-tutorial.dev</title>
-    <link>http://localhost:1313/french/introduction-to-flutter/installing-flutter-sdk/</link>
+    <link>http://localhost:64752/french/introduction-to-flutter/installing-flutter-sdk/</link>
     <description>Recent content in Installing Flutter SDK on dart-tutorial.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/french/introduction-to-flutter/installing-flutter-sdk/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:64752/french/introduction-to-flutter/installing-flutter-sdk/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

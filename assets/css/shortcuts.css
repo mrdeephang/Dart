@@ -19,7 +19,10 @@
 
 /* Main Topics (Top Level) - Show plain numbers without boxes */
 /* Targets both expanded sidebar entries and the collapsed icons shown on mobile/narrow view */
-#sidebar :is(.is-fs-expandable-icon, .is-sidebar-list-wrapper > li > .card) .card-header-title > i.fa:not(.fa-home) {
+#sidebar
+  :is(.is-fs-expandable-icon, .is-sidebar-list-wrapper > li > .card)
+  .card-header-title
+  > i.fa:not(.fa-home) {
   counter-increment: shadocs-section;
   display: inline-flex !important;
   background: transparent !important;
@@ -32,7 +35,10 @@
   font-weight: 700 !important;
 }
 
-#sidebar :is(.is-fs-expandable-icon, .is-sidebar-list-wrapper > li > .card) .card-header-title > i.fa:not(.fa-home)::before {
+#sidebar
+  :is(.is-fs-expandable-icon, .is-sidebar-list-wrapper > li > .card)
+  .card-header-title
+  > i.fa:not(.fa-home)::before {
   content: counter(shadocs-section) !important;
 }
 
@@ -120,11 +126,42 @@
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .dart-run-code pre {
   margin: 0 !important;
   border-radius: 8px !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* 
+  ROOT CAUSE FIX:
+  The theme sets #contentHome { display:flex; flex-direction:column; justify-content:center }.
+  justify-content:center vertically centers all children. When the page content is taller
+  than the viewport, the TOP portion overflows into negative scroll space, which is
+  unreachable — making it appear "chopped". Overriding to flex-start fixes this completely.
+*/
+#contentHome {
+  justify-content: flex-start !important;
+}
+
+/* Sidebar anchor scroll offset */
+h1[id],
+h2[id],
+h3[id],
+h4[id],
+h5[id],
+h6[id] {
+  scroll-margin-top: 80px;
 }

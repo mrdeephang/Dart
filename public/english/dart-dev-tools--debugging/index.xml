@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Dart Dev Tools &amp; Debugging on dart-tutorial.dev</title>
-    <link>http://localhost:1313/english/dart-dev-tools--debugging/</link>
+    <link>http://localhost:64752/english/dart-dev-tools--debugging/</link>
     <description>Recent content in Dart Dev Tools &amp; Debugging on dart-tutorial.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:1313/english/dart-dev-tools--debugging/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:64752/english/dart-dev-tools--debugging/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
