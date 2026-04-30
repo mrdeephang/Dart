@@ -3,6 +3,7 @@
 `dart-dev` is a Hugo-based documentation website for learning Dart and Flutter fundamentals through structured tutorials.
 
 The site includes:
+
 - English and French content trees
 - Topic-based sections (Introduction, Collections, Async, OOP, File Handling, Flutter, and more)
 - Custom branding assets (logo, touch logo, favicon)
@@ -76,6 +77,7 @@ hugo --cleanDestinationDir
 ## Deployment
 
 Because this is a static Hugo site, you can deploy `public/` to:
+
 - Cloudflare Pages
 - Netlify
 - Vercel
@@ -83,6 +85,7 @@ Because this is a static Hugo site, you can deploy `public/` to:
 - S3 + CloudFront
 
 Typical CI flow:
+
 1. Install Hugo
 2. Run `hugo`
 3. Publish `public/`
@@ -91,3 +94,5 @@ Typical CI flow:
 
 - `public/` contains generated files and may change frequently.
 - If you update source content/config, rebuild the site before deployment.
+
+All rights reserved © 2026
