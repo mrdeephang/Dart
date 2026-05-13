@@ -27,7 +27,7 @@ The site includes:
 
 ## Run Locally
 
-### 1) Install Hugo
+### 1. Install Hugo
 
 Install Hugo Extended (recommended) and verify:
 
@@ -35,7 +35,7 @@ Install Hugo Extended (recommended) and verify:
 hugo version
 ```
 
-### 2) Start the development server
+### 2. Start the development server
 
 From the repository root:
 
