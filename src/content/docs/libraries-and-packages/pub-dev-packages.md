@@ -1,6 +1,6 @@
 ---
 title: "Packages from pub.dev"
-description: "Dependency Management: Centralized repository Versioning: Semantic versioning Quality Indicators: Likes, popularity, health Categories: Flutter, web..."
+description: "Find, add, and manage community packages in pubspec.yaml using dart pub add."
 sidebar:
   order: 5
 ---

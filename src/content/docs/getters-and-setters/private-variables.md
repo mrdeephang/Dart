@@ -1,6 +1,6 @@
 ---
 title: "Use with Private Variables"
-description: "Encapsulation: Hide implementation Controlled Access: Validate changes API Stability: Change internals safely Naming Convention: underscore prefix"
+description: "Encapsulate private underscore fields behind validated public getters and setters."
 sidebar:
   order: 4
 ---

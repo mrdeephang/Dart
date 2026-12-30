@@ -1,6 +1,6 @@
 ---
 title: "Abstract Classes"
-description: "Abstract classes define incomplete blueprints. Cannot be instantiated directly. Enforce implementation contracts. Support partial implementations."
+description: "Define blueprints with abstract classes to enforce implementation contracts while sharing base code."
 sidebar:
   order: 3
 ---

@@ -1,6 +1,6 @@
 ---
 title: "File Existence Check"
-description: "In Dart, file operations often require checking if a file exists before performing actions such as reading, writing, or deleting the file. This..."
+description: "Verify whether files or directories exist before reading or writing using exists() and existsSync()."
 sidebar:
   order: 4
 ---

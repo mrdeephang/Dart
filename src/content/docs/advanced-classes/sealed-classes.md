@@ -1,6 +1,6 @@
 ---
 title: "Sealed Classes"
-description: "Sealed classes define a fixed hierarchy of subtypes. Enable exhaustive pattern matching. Compile-time safety for state modeling. Alternative to..."
+description: "Model closed type hierarchies with Dart 3 sealed classes for exhaustive, compiler-checked switch expressions."
 sidebar:
   order: 4
 ---

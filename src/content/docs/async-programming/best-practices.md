@@ -1,6 +1,6 @@
 ---
 title: "Async Best Practices"
-description: "Asynchronous programming in Dart allows you to perform operations like I/O tasks and computations concurrently without blocking the main thread..."
+description: "Apply reliable async patterns in Dart, including proper error handling, timeouts, and stream cleanup."
 sidebar:
   order: 10
 ---

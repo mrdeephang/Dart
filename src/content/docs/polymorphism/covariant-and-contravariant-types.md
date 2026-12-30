@@ -1,6 +1,6 @@
 ---
 title: "Covariant and Contravariant Types"
-description: "Covariance: Preserves inheritance (return types) Contravariance: Reverses inheritance (parameters) Dart 2.x: Sound type system Use Cases: Flexible yet..."
+description: "Understand subtype parameter and return type rules, including Dart's covariant keyword."
 sidebar:
   order: 4
 ---

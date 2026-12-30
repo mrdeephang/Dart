@@ -1,6 +1,6 @@
 ---
 title: "File Error Handling"
-description: "Error handling is crucial for writing robust Dart applications. Proper error handling helps manage unexpected conditions gracefully, ensuring your..."
+description: "Catch FileSystemException and OS-level I/O failures cleanly during file operations."
 sidebar:
   order: 9
 ---

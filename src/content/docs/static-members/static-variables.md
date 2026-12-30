@@ -1,6 +1,6 @@
 ---
 title: "Static Variables"
-description: "Class-Level Storage: Associated with class not instances Shared State: Visible to all instances Memory Efficiency: Single allocation Use Cases..."
+description: "Declare class-wide static fields shared across every instance of a class."
 sidebar:
   order: 1
 ---

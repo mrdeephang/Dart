@@ -1,6 +1,6 @@
 ---
 title: "Importing Dart Libraries"
-description: "Code Reuse: Share functionality across files Core Libraries: Built-in Dart libraries Third-party: External package imports Organization: Logical code..."
+description: "Import built-in dart:* libraries, local files, and external packages into your Dart code."
 sidebar:
   order: 1
 ---

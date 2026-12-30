@@ -1,6 +1,6 @@
 ---
 title: "Dart DevTools & Debugging"
-description: "Dart provides a comprehensive suite of tools for debugging, profiling, and optimizing applications. The Dart DevTools offer real-time insights into app..."
+description: "Debug, profile, format, and analyze Dart and Flutter applications using DevTools and SDK CLI utilities."
 ---
 Dart provides a comprehensive suite of tools for debugging, profiling, and optimizing applications. The **Dart DevTools** offer real-time insights into app performance, memory usage, and widget trees (for Flutter). Debugging features like breakpoints and logging help identify issues quickly, while linting and formatting tools ensure code consistency. These tools are essential for maintaining production-quality Dart applications across all platforms.
 

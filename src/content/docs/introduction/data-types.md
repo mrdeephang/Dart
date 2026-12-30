@@ -1,6 +1,6 @@
 ---
 title: "Data Types"
-description: "Dart is a statically typed language, which means that the type of variable is known at compile time. However, using the dynamic keyword, Dart can also..."
+description: "Explore Dart's built-in data types including int, double, String, bool, List, Map, and dynamic."
 sidebar:
   order: 4
 ---

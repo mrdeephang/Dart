@@ -1,6 +1,6 @@
 ---
 title: "Creating and Publishing Packages"
-description: "Code Sharing: Reusable components Standard Structure: pub conventions Versioning: Semantic versioning Publication: pub.dev upload Definition: Required..."
+description: "Structure, version, test, and publish your own Dart packages to pub.dev."
 sidebar:
   order: 6
 ---

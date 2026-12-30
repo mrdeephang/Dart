@@ -1,6 +1,6 @@
 ---
 title: "Mixins"
-description: "Mixins enable code reuse across hierarchies. Add capabilities without inheritance. Support multiple composition. Restricted using on clauses..."
+description: "Share reusable behavior across unrelated classes with mixins, the with keyword, and on constraints."
 sidebar:
   order: 8
 ---

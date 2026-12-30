@@ -1,6 +1,6 @@
 ---
 title: "List and Set Literals"
-description: "In Dart, collections like Lists and Sets can be made immutable by using the const keyword. An immutable collection is a collection that cannot be..."
+description: "Create typed, growable, and compile-time constant Lists and Sets using literal syntax."
 sidebar:
   order: 8
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Future in Dart"
-description: "A Future in Dart represents a potential value or error that will be available at some point in the future. It is commonly used for asynchronous..."
+description: "Work with Future values and asynchronous computations using then, catchError, and Future.delayed."
 sidebar:
   order: 1
 ---

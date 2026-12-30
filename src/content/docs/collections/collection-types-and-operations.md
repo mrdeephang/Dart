@@ -1,6 +1,6 @@
 ---
 title: "Collection Types & Operations"
-description: "In Dart, collections can hold elements of mixed types by using the dynamic type. This allows you to create collections where the type of each element..."
+description: "Store typed, mixed, or nested data across Lists, Sets, and Maps and transform them cleanly."
 sidebar:
   order: 1
 ---

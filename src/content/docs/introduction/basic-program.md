@@ -1,6 +1,6 @@
 ---
 title: "Basic Program"
-description: "In this tutorial, we'll go through the process of writing, understanding, and running a simple Dart program that prints \"Hello, World!\" to the console."
+description: "Write, understand, and run your first Hello World program in Dart using the main() entrypoint."
 sidebar:
   order: 2
 ---

@@ -131,3 +131,22 @@ dart-runner .expressive-code .frame {
 .hero h1 {
   letter-spacing: -0.025em;
 }
+
+/* Search Modal Polish (Production Pagefind) */
+#starlight__search mark {
+  background-color: var(--sl-color-accent-low) !important;
+  color: var(--sl-color-accent-high) !important;
+  padding: 0.05em 0.25em;
+  border-radius: 0.25rem;
+  font-weight: 600;
+}
+
+#starlight__search .pagefind-ui__search-input {
+  border-radius: 0.5rem;
+}
+
+#starlight__search .pagefind-ui__result-excerpt {
+  color: var(--sl-color-gray-2);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}

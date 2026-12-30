@@ -1,6 +1,6 @@
 ---
 title: "Conditional Statements"
-description: "Conditional statements in Dart allow you to execute different blocks of code based on certain conditions. Here's a breakdown of the main types of..."
+description: "Branch code execution cleanly using if, else if, and else statements in Dart."
 sidebar:
   order: 1
 ---

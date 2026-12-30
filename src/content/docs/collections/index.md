@@ -1,6 +1,6 @@
 ---
 title: "Dart Collections"
-description: "Dart provides a rich set of collections to efficiently store and manipulate data. The three main types of collections are Lists, Sets, and Maps. A List..."
+description: "Work with Dart's core collection types, including Lists, Sets, Maps, Iterables, and collection operators."
 ---
 Dart provides a rich set of collections to efficiently store and manipulate data. The three main types of collections are **Lists**, **Sets**, and **Maps**. A **List** is an ordered collection that allows duplicate elements and provides indexed access. A **Set** is an unordered collection of unique items, best used when duplicates are not needed. A **Map** is a key-value store that allows fast lookups and updates via keys. Dart also offers various methods for filtering, transforming, and iterating over these collections, as well as performance tools for managing complex data structures efficiently.
 

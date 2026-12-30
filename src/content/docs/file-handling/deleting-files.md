@@ -1,6 +1,6 @@
 ---
 title: "Deleting Files in Dart"
-description: "Dart provides robust tools for handling file operations, including file deletion. The dart:io library is the key module that enables developers to..."
+description: "Delete files and clean up temporary paths safely using File.delete() and existence checks."
 sidebar:
   order: 3
 ---

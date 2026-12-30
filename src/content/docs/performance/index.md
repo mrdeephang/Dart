@@ -1,6 +1,6 @@
 ---
 title: "Memory Management & Performance"
-description: "Dart provides robust memory management and performance optimization capabilities. The garbage collector automatically handles memory..."
+description: "Understand Dart garbage collection, compile-time constants, profiling, and performance tuning."
 ---
 Dart provides robust memory management and performance optimization capabilities. The garbage collector automatically handles memory allocation/reclamation, while const objects and compile-time constants optimize memory usage. Performance profiling tools help identify bottlenecks, and benchmarking techniques enable measurable optimizations. These features are essential for building high-performance Dart applications.
 

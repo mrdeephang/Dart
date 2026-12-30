@@ -1,6 +1,6 @@
 ---
 title: "Dart File Handling"
-description: "Dart provides robust support for file handling, enabling operations such as reading, writing, and manipulating files and directories. This section..."
+description: "Read, write, inspect, and manage local files and directories using Dart's dart:io library."
 ---
 Dart provides robust support for file handling, enabling operations such as reading, writing, and manipulating files and directories. This section covers various aspects of file handling in Dart.
 

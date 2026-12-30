@@ -1,6 +1,6 @@
 ---
 title: "Benchmarking and Optimization Tips"
-description: "Benchmarking measures code execution metrics. Optimization should be data-driven. Focus on algorithmic improvements first. Micro-optimizations as last..."
+description: "Measure execution time with Stopwatch and benchmark_harness before applying targeted optimizations."
 sidebar:
   order: 4
 ---

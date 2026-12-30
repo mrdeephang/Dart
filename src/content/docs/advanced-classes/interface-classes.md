@@ -1,6 +1,6 @@
 ---
 title: "Interface Classes"
-description: "Interface classes define pure contracts. Support multiple implementation. Definition: interface modifier. Definition: implements keyword. Definition..."
+description: "Define pure contracts with Dart 3 interface classes that outside libraries can implement but not extend."
 sidebar:
   order: 5
 ---

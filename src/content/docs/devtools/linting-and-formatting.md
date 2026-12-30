@@ -1,6 +1,6 @@
 ---
 title: "Linting and Formatting"
-description: "Code Quality Tools enforce consistent style and catch potential errors. dart format: Opinionated code formatter dart analyze: Static analysis with..."
+description: "Keep code consistent and bug-free with dart format, dart analyze, and analysis_options.yaml rules."
 sidebar:
   order: 4
 ---

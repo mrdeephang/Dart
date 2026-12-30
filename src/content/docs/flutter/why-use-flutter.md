@@ -1,6 +1,6 @@
 ---
 title: "Why Use Flutter?"
-description: "Flutter offers unique advantages for cross-platform development Combines native performance with developer productivity Backed by Google with strong..."
+description: "See why teams choose Flutter for native compilation, hot reload productivity, and shared UI code."
 sidebar:
   order: 2
 ---

@@ -1,6 +1,6 @@
 ---
 title: "File Path Manipulation"
-description: "Handling file paths effectively is a crucial part of file management in any programming language. Dart provides tools through the dart:io library and..."
+description: "Build, join, normalize, and parse cross-platform file paths safely using Platform and package:path."
 sidebar:
   order: 7
 ---

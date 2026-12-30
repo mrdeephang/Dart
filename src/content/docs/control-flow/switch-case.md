@@ -1,6 +1,6 @@
 ---
 title: "Switch Case in Dart"
-description: "The switch case in Dart is a control flow statement that allows you to execute one code block from multiple possible cases based on the value of an..."
+description: "Match values cleanly across multiple branches using Dart switch statements and expressions."
 sidebar:
   order: 3
 ---

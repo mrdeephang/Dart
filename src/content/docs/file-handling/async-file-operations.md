@@ -1,6 +1,6 @@
 ---
 title: "Asynchronous File Operations"
-description: "Asynchronous file operations in Dart allow you to perform file system tasks without blocking the main execution thread. This is crucial for maintaining..."
+description: "Keep apps responsive by reading, writing, and streaming large files asynchronously."
 sidebar:
   order: 8
 ---

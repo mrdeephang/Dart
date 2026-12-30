@@ -1,6 +1,6 @@
 ---
 title: "File-level Privacy"
-description: "Library Scope: Privacy works across files in same library part/part of: Splitting libraries into files Visibility: Private members shared within library"
+description: "See how library-scoped privacy behaves across files and when splitting libraries with part and part of."
 sidebar:
   order: 2
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Custom Getters and Setters"
-description: "Explicit Control: Custom access logic Validation: Check values before setting Computation: Derived properties Syntax: Maintains field-like access"
+description: "Write custom get and set accessors for computed values and input validation with clean field syntax."
 sidebar:
   order: 2
 ---

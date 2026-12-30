@@ -1,6 +1,6 @@
 ---
 title: "Import Aliases"
-description: "Naming Conflicts: Solve identifier clashes Readability: Clarify origins Usage: Common with platform libraries Definition: Simple renaming Definition..."
+description: "Resolve naming conflicts between libraries cleanly using the as keyword."
 sidebar:
   order: 2
 ---

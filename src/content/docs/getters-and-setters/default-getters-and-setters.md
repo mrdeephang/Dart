@@ -1,6 +1,6 @@
 ---
 title: "Default Getters and Setters"
-description: "Implicit Accessors: Created automatically for all fields Field-like Syntax: Accessed like regular fields No Overhead: No performance penalty Uniform..."
+description: "Learn how Dart automatically generates implicit getters and setters for public instance fields."
 sidebar:
   order: 1
 ---

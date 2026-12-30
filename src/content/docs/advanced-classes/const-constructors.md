@@ -1,6 +1,6 @@
 ---
 title: "Const Constructors"
-description: "Const constructors create compile-time constants. Produce canonicalized instances. Require immutable objects. Enable performance optimizations..."
+description: "Build immutable compile-time constants with const constructors for canonicalized instances and better performance."
 sidebar:
   order: 12
 ---

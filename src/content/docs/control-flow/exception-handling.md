@@ -1,6 +1,6 @@
 ---
 title: "Exception Handling in Dart"
-description: "Exception handling in Dart is a crucial mechanism for managing errors and exceptional conditions that occur during program execution. It enables your..."
+description: "Throw and handle runtime errors safely using try, on, catch, finally, and custom exceptions."
 sidebar:
   order: 6
 ---

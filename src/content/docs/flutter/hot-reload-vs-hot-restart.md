@@ -1,6 +1,6 @@
 ---
 title: "Hot Reload vs Hot Restart"
-description: "Hot Reload: Inject updated code while preserving app state. Hot Restart: Fully restart app with new code. Critical for Flutter developer workflow."
+description: "Understand when Flutter Hot Reload preserves widget state versus when a full Hot Restart is required."
 sidebar:
   order: 8
 ---

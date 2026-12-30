@@ -1,6 +1,6 @@
 ---
 title: "Microtasks and Event Loops"
-description: "Microtasks and the Event Loop are essential components in Dart for managing asynchronous operations efficiently. They ensure that tasks are executed in..."
+description: "Understand how Dart schedules tasks between the Microtask Queue and the Event Queue inside the Event Loop."
 sidebar:
   order: 8
 ---

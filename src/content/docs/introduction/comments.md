@@ -1,6 +1,6 @@
 ---
 title: "Comments"
-description: "In Dart, comments are used to annotate the code for better understanding and documentation. There are two types of comments supported in Dart..."
+description: "Document Dart code using single-line, multi-line, and doc comment (///) syntax."
 sidebar:
   order: 6
 ---

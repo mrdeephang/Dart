@@ -1,6 +1,6 @@
 ---
 title: "Record Syntax"
-description: "Positional Records bundle values without names Immutable by design with value semantics Type annotations are optional but recommended Perfect for..."
+description: "Create immutable positional records to group and return multiple values without defining a class."
 sidebar:
   order: 1
 ---

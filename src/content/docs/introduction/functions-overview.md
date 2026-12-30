@@ -1,6 +1,6 @@
 ---
 title: "Functions Overview"
-description: "Functions in Dart are reusable blocks of code that can be called with or without parameters. They help to reduce redundancy and make the code more..."
+description: "Learn the basics of defining reusable functions with parameters and return types in Dart."
 sidebar:
   order: 7
 ---

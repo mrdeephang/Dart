@@ -1,6 +1,6 @@
 ---
 title: "Introduction to Flutter"
-description: "Flutter is Google's open-source UI toolkit for building natively compiled applications for mobile, web, and desktop from a single codebase. It uses the..."
+description: "Transition from Dart into Flutter to build fast, cross-platform mobile, web, and desktop apps."
 ---
 Flutter is Google's open-source UI toolkit for building natively compiled applications for mobile, web, and desktop from a single codebase. It uses the Dart programming language and provides a rich set of customizable widgets for creating beautiful, fast applications with productive developer workflows.
 

@@ -1,6 +1,6 @@
 ---
 title: "Concurrent Asynchronous Operations"
-description: "Handling concurrent asynchronous operations is crucial for developing responsive applications. Dart provides several mechanisms to manage these..."
+description: "Run multiple async tasks concurrently and collect results efficiently with Future.wait and Future.any."
 sidebar:
   order: 4
 ---

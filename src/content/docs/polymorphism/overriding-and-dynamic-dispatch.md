@@ -1,6 +1,6 @@
 ---
 title: "Overriding and Dynamic Dispatch"
-description: "Method Overriding: Subclass redefinition Dynamic Dispatch: Runtime method selection @override: Explicit annotation Performance: Virtual call overhead"
+description: "Customize subclass behavior with @override and learn how Dart resolves method calls at runtime."
 sidebar:
   order: 3
 ---

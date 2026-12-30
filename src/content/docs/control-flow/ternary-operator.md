@@ -1,6 +1,6 @@
 ---
 title: "Ternary Operator in Dart"
-description: "The ternary operator in Dart provides a concise way to perform conditional operations. It is a shorthand for simple if-else statements and helps reduce..."
+description: "Write concise inline conditional expressions with Dart's ternary operator (condition ? a : b)."
 sidebar:
   order: 2
 ---

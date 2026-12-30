@@ -1,6 +1,6 @@
 ---
 title: "Understanding Flutter Project Structure"
-description: "Project Structure organizes app components Platform-neutral Dart code vs platform-specific Standardized layout for team collaboration Configuration..."
+description: "Understand lib/, pubspec.yaml, test/, and platform folders inside a standard Flutter project."
 sidebar:
   order: 6
 ---

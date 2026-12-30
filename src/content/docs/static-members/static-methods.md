@@ -1,6 +1,6 @@
 ---
 title: "Static Methods"
-description: "Class Operations: Not instance-specific No this: Cannot access instance members Utility Functions: Common use case Factory Patterns: Alternative..."
+description: "Define utility methods and factory helpers directly on a class using static methods."
 sidebar:
   order: 2
 ---

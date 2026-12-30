@@ -1,6 +1,6 @@
 ---
 title: "Enums"
-description: "Enums define fixed sets of values. Lightweight alternative to classes. Support methods and properties. Enable exhaustive switching. Definition: Members..."
+description: "Model fixed sets of constants with enhanced Dart enums that support fields, methods, and exhaustive switches."
 sidebar:
   order: 9
 ---

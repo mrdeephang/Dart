@@ -1,6 +1,6 @@
 ---
 title: "Loops in Dart"
-description: "Loops are fundamental for performing repetitive tasks in programming. Dart provides several types of loops to handle different scenarios. Below is a..."
+description: "Repeat work in Dart with for, for-in, while, and do-while loops."
 sidebar:
   order: 4
 ---

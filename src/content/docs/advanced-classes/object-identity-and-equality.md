@@ -1,6 +1,6 @@
 ---
 title: "Object Identity & Equality"
-description: "Identity: Whether two references point to the same object. Equality: Semantic value comparison. Critical for collections and comparisons. Customizable..."
+description: "Compare reference identity with identical() against semantic value equality using == and hashCode."
 sidebar:
   order: 2
 ---

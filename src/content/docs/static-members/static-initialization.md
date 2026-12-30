@@ -1,6 +1,6 @@
 ---
 title: "Static Initialization"
-description: "Run-once Logic: Complex setup Lazy Evaluation: Deferred until first use Error Handling: Safe initialization Alternatives: Top-level functions..."
+description: "Handle lazy static field initialization and one-time setup cleanly in Dart."
 sidebar:
   order: 3
 ---

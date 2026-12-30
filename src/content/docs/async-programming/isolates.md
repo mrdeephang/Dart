@@ -1,6 +1,6 @@
 ---
 title: "Isolates in Dart"
-description: "Isolates are Dart's mechanism for concurrent programming. They allow you to run code in parallel, making use of multiple CPU cores without sharing..."
+description: "Run CPU-intensive work in parallel across isolated memory spaces using Isolate.run and Isolate.spawn."
 sidebar:
   order: 9
 ---

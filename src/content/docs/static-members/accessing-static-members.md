@@ -1,6 +1,6 @@
 ---
 title: "Accessing Static Members"
-description: "Class Reference: Accessed via class name Inheritance: Not polymorphic Visibility: Public/private rules apply Import Aliases: Affects access syntax"
+description: "Access static fields and methods via class names, import prefixes, and scope rules."
 sidebar:
   order: 4
 ---

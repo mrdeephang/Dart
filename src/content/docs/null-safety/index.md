@@ -1,6 +1,6 @@
 ---
 title: "Null Safety in Dart"
-description: "Master Dart sound null safety: nullable types (?, !), null-aware operators (??, ?.), late initialization, type promotion, and collections."
+description: "Master sound null safety, nullable types (?, !), null-aware operators (??, ?.), late, and type promotion."
 ---
 Sound null safety guarantees that variables cannot hold `null` unless you explicitly allow it in their type. Errors that used to crash apps at runtime are caught by the analyzer before your code ever runs.
 

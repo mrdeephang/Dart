@@ -1,6 +1,6 @@
 ---
 title: "Lists in Dart"
-description: "Lists in Dart are ordered collections of items. They can store elements of the same type or mixed types. Lists are zero-indexed, meaning the first..."
+description: "Create, index, slice, sort, and transform ordered collections with Dart's List class."
 sidebar:
   order: 2
 ---

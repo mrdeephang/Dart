@@ -1,6 +1,6 @@
 ---
 title: "Dart Asynchronous Programming"
-description: "Asynchronous programming in Dart allows developers to handle operations that might take time to complete, such as network requests, file I/O, or..."
+description: "Handle non-blocking work in Dart using Futures, async and await, Streams, Event Loops, and Isolates."
 ---
 Asynchronous programming in Dart allows developers to handle operations that might take time to complete, such as network requests, file I/O, or database queries, without blocking the execution of other code. This ensures that applications remain responsive and can continue processing other tasks while waiting for these operations to finish.
 

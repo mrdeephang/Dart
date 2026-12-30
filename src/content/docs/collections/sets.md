@@ -1,6 +1,6 @@
 ---
 title: "Sets in Dart"
-description: "A Set in Dart is an unordered collection of unique items. Unlike Lists, Sets do not allow duplicate elements, and they are not indexed, meaning you..."
+description: "Store unique unordered items and run union, intersection, and difference operations with Dart Sets."
 sidebar:
   order: 3
 ---

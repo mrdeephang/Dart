@@ -1,6 +1,6 @@
 ---
 title: "Access Modifier Best Practices"
-description: "Encapsulation: Minimize public surface Documentation: Comment public APIs Testing: Strategies for private members Evolution: Managing breaking changes"
+description: "Follow practical encapsulation guidelines to minimize public API surface and test private behavior safely."
 sidebar:
   order: 4
 ---

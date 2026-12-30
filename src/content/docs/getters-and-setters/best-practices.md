@@ -1,6 +1,6 @@
 ---
 title: "Getters & Setters Best Practices"
-description: "API Design: Thoughtful property exposure Performance: Consider access patterns Maintainability: Clear documentation Consistency: Team conventions"
+description: "Design clean property APIs by keeping getters side-effect free and setters predictable."
 sidebar:
   order: 5
 ---

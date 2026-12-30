@@ -1,6 +1,6 @@
 ---
 title: "Using Completer in Dart"
-description: "A Completer in Dart is a utility that helps you manage the completion of asynchronous operations. It allows you to create and control a Future that can..."
+description: "Manually create and resolve Futures using Completer to bridge callback-based APIs."
 sidebar:
   order: 7
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Break and Continue in Dart"
-description: "The break statement in Dart is used to exit from a loop immediately, regardless of whether the loop's condition is still true. It is commonly used when..."
+description: "Exit loops early with break or skip individual iterations with continue."
 sidebar:
   order: 5
 ---

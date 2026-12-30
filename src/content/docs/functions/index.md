@@ -1,6 +1,6 @@
 ---
 title: "Functions in Dart"
-description: "Functions in Dart are fundamental building blocks that encapsulate a set of instructions to perform specific tasks. They can take inputs (parameters)..."
+description: "Define functions in Dart with typed parameters, optional and named arguments, arrow syntax, and closures."
 ---
 ## Function in Dart
 

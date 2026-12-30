@@ -1,6 +1,6 @@
 ---
 title: "Installing Flutter SDK"
-description: "Flutter SDK contains tools to build Flutter apps Platform-specific installation required Includes Dart SDK, compilers, and tooling Verified through..."
+description: "Install the Flutter SDK on your operating system and verify dependencies with flutter doctor."
 sidebar:
   order: 3
 ---

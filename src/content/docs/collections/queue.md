@@ -1,6 +1,6 @@
 ---
 title: "Queue in Dart"
-description: "Queues in Dart are ordered collections optimized for adding/removing elements at both ends. Unlike lists, they're efficient for operations at..."
+description: "Add and remove elements efficiently from both ends using Dart's Queue collection."
 sidebar:
   order: 7
 ---

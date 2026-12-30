@@ -1,6 +1,6 @@
 ---
 title: "show and hide Keywords"
-description: "Selective Import: Control namespace API Surface: Minimize exposure Performance: Reduce loaded symbols Readability: Clear dependencies Definition..."
+description: "Limit which symbols enter your file's namespace using show and hide on import statements."
 sidebar:
   order: 3
 ---

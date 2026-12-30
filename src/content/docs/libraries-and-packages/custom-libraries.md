@@ -1,6 +1,6 @@
 ---
 title: "Custom Libraries"
-description: "Code Organization: Logical grouping Privacy Control: Hide implementation Reusability: Share across projects Definition: library keyword Definition..."
+description: "Structure custom Dart libraries with library, export, and src/ conventions for clean APIs."
 sidebar:
   order: 4
 ---

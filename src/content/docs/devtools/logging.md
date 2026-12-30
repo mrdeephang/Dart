@@ -1,6 +1,6 @@
 ---
 title: "Logging in Dart"
-description: "Logging helps track application behavior and debug issues. Dart offers multiple logging methods: print(), debugPrint(), and the logging package. Logs..."
+description: "Log diagnostics cleanly using print(), debugPrint(), dart:developer log(), and the logging package."
 sidebar:
   order: 3
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Creating a New Flutter Project"
-description: "Project Creation initializes app structure Uses flutter create command Configures platform-specific files Sets up default dependencies Definition..."
+description: "Scaffold a new Flutter app with flutter create and configure organization IDs and target platforms."
 sidebar:
   order: 5
 ---

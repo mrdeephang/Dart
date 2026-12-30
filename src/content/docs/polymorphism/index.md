@@ -1,6 +1,6 @@
 ---
 title: "Polymorphism in Dart"
-description: "Polymorphism allows objects to take on many forms, enabling flexible and reusable code. Dart supports polymorphism through inheritance, interfaces, and..."
+description: "Write flexible, extensible Dart code using overriding, dynamic dispatch, and interface polymorphism."
 ---
 Polymorphism allows objects to take on many forms, enabling flexible and reusable code. Dart supports polymorphism through inheritance, interfaces, and method overriding, with both compile-time and runtime variations.
 

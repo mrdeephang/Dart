@@ -1,6 +1,6 @@
 ---
 title: "Collection Performance"
-description: "Understanding the time complexity of operations on collections in Dart is crucial for optimizing performance. Different types of collections (Lists..."
+description: "Compare lookup, insertion, and iteration time complexity across Lists, Sets, Maps, and Queues."
 sidebar:
   order: 11
 ---

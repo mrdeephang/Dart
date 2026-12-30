@@ -1,6 +1,6 @@
 ---
 title: "Debugging with Breakpoints"
-description: "Breakpoints pause code execution for inspection. Supported in IDEs (VSCode, Android Studio) and DevTools. Allows examining variables, call stack, and..."
+description: "Pause execution with IDE breakpoints, conditional breakpoints, logpoints, and the debugger() statement."
 sidebar:
   order: 2
 ---

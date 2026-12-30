@@ -1,6 +1,6 @@
 ---
 title: "Using Dart DevTools"
-description: "Explore Dart DevTools to inspect memory, profile CPU hotspots, monitor network traffic, and debug Dart and Flutter apps."
+description: "Inspect logs, memory usage, CPU flame charts, and network requests using Dart DevTools."
 sidebar:
   order: 1
 ---

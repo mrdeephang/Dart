@@ -1,6 +1,6 @@
 ---
 title: "Single Subscription vs. Broadcast Streams"
-description: "In Dart, streams are an essential tool for handling asynchronous data sequences. Streams allow you to receive a sequence of data asynchronously, which..."
+description: "Compare single-subscription streams with broadcast streams for one-time pipelines versus multi-listener events."
 sidebar:
   order: 6
 ---

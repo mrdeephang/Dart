@@ -1,6 +1,6 @@
 ---
 title: "Inheritance"
-description: "Inheritance enables code reuse through parent-child relationships. Dart uses single inheritance (one superclass per class). Supports method overriding..."
+description: "Reuse code with single inheritance using extends, method overriding, and super constructors."
 sidebar:
   order: 1
 ---

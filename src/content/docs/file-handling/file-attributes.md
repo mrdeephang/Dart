@@ -1,6 +1,6 @@
 ---
 title: "File Attributes in Dart"
-description: "File attributes are key metadata that provide information about a file, such as its size, creation date, last modification date, and permissions..."
+description: "Inspect file size, modification timestamps, and FileStat metadata in Dart."
 sidebar:
   order: 5
 ---

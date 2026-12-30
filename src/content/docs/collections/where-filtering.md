@@ -1,6 +1,6 @@
 ---
 title: "Filtering with where()"
-description: "The where method in Dart is used to filter elements in a collection based on a condition. It returns a new iterable that contains only the elements..."
+description: "Filter Lists, Sets, and Iterables cleanly by predicate conditions using the where method."
 sidebar:
   order: 10
 ---

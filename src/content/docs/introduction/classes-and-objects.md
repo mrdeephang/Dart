@@ -1,6 +1,6 @@
 ---
 title: "Classes and Objects"
-description: "In Dart, a class is a blueprint for creating objects (instances). It defines properties (fields) and behaviors (methods) that the objects created from..."
+description: "Get an introduction to defining classes, fields, constructors, and object instances in Dart."
 sidebar:
   order: 8
 ---

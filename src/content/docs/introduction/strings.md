@@ -1,6 +1,6 @@
 ---
 title: "Strings in Dart"
-description: "In Dart, a string is a sequence of UTF-16 code units. Strings are used to represent text. Dart supports single quotes ('), double quotes (\"), triple..."
+description: "Work with single-line and multi-line strings, string interpolation, and common String methods."
 sidebar:
   order: 5
 ---

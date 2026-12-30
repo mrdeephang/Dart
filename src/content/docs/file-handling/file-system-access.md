@@ -1,6 +1,6 @@
 ---
 title: "File System Access"
-description: "File system access in Dart allows you to interact with files and directories on the user's device. Using the dart:io library, you can perform various..."
+description: "Inspect paths, check entity types, watch directory changes, and manage permissions with dart:io."
 sidebar:
   order: 10
 ---

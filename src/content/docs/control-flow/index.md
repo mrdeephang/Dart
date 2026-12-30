@@ -1,6 +1,6 @@
 ---
 title: "Control Flow & Exceptions"
-description: "This section covers the essentials of Dart's conditions and loops, including if-else statements, switch-case, various loop types, and error handling..."
+description: "Control program execution in Dart with conditionals, ternary expressions, switches, loops, and exceptions."
 ---
 ## Dart Conditions and Loops
 

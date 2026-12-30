@@ -1,6 +1,6 @@
 ---
 title: "Generics"
-description: "Generics enable type-safe abstractions. Parameterize classes and methods. Reusable across different types. Foundation of collection types. Definition..."
+description: "Write reusable, type-safe classes and methods using parameterized types and generic constraints."
 sidebar:
   order: 7
 ---

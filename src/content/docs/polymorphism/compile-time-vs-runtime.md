@@ -1,6 +1,6 @@
 ---
 title: "Compile-time vs Runtime Polymorphism"
-description: "Compile-time: Resolved during compilation (method overloading) Runtime: Determined at execution (method overriding) Dart's Model: Primarily runtime..."
+description: "Compare static compile-time dispatch with runtime method overriding in Dart."
 sidebar:
   order: 1
 ---

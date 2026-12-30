@@ -1,6 +1,6 @@
 ---
 title: "Spread Operator & Collection If"
-description: "The spread operator (...) in Dart is used to insert multiple elements from another collection into a list or set. It allows you to \"spread\" the..."
+description: "Compose collections declaratively using spread (...), null-aware spread (...? ), collection if, and collection for."
 sidebar:
   order: 9
 ---

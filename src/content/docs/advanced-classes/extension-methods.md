@@ -1,6 +1,6 @@
 ---
 title: "Extension Methods"
-description: "Extensions augment existing types. Add functionality without subclassing. Compile-time syntactic sugar. Scoped to library imports. Definition..."
+description: "Add new methods and getters to existing types and third-party classes without modifying or subclassing them."
 sidebar:
   order: 10
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Access Modifiers in Dart"
-description: "Dart controls visibility through a simple but powerful privacy model based on library boundaries. Unlike many OOP languages, Dart uses implicit public..."
+description: "Understand Dart library privacy, public vs. private members, and how library boundaries control visibility."
 ---
 Dart controls visibility through a simple but powerful privacy model based on library boundaries. Unlike many OOP languages, Dart uses implicit public access and explicit private access (with `_` prefix) to manage encapsulation and API boundaries.
 

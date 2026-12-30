@@ -1,6 +1,6 @@
 ---
 title: "Reading Files in Dart"
-description: "File handling is a key aspect of programming that allows you to work with files on the filesystem. In Dart, file handling is made easy through the..."
+description: "Read text and binary files synchronously and asynchronously with dart:io File methods."
 sidebar:
   order: 1
 ---

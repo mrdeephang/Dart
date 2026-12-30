@@ -1,6 +1,6 @@
 ---
 title: "What is Flutter?"
-description: "Flutter is an open-source UI software development kit by Google. Builds cross-platform apps from single codebase. Uses Dart programming language..."
+description: "Learn how Flutter renders cross-platform UIs from a single Dart codebase using composable widgets."
 sidebar:
   order: 1
 ---

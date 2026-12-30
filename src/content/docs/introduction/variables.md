@@ -1,6 +1,6 @@
 ---
 title: "Variables"
-description: "Dart is a strongly typed programming language that uses both static and dynamic typing. Here's a breakdown of how variables work in Dart: Variables in..."
+description: "Declare mutable and immutable variables in Dart using var, explicit types, final, and const."
 sidebar:
   order: 3
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Lazy Getters"
-description: "Late Initialization: Compute on first access Memoization: Cache results Performance: Avoid unnecessary computation Syntax: Regular getter with caching"
+description: "Defer expensive computations until first access and cache results cleanly with lazy getters."
 sidebar:
   order: 3
 ---

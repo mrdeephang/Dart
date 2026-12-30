@@ -1,6 +1,6 @@
 ---
 title: "Setting Up Development Environment"
-description: "Development Setup varies by target platform Requires IDE and platform-specific tools Emulator configuration for testing Device debugging capabilities"
+description: "Configure VS Code or Android Studio, emulators, and physical devices for Flutter development."
 sidebar:
   order: 4
 ---

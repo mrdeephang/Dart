@@ -1,6 +1,6 @@
 ---
 title: "Record Decomposition"
-description: "Destructuring unpacks records into variables Works with both positional and named records Supports pattern ignoring with underscore Enables concise..."
+description: "Unpack positional and named record fields concisely into local variables via destructuring."
 sidebar:
   order: 3
 ---

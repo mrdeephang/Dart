@@ -1,6 +1,6 @@
 ---
 title: "Performance Profiling Basics"
-description: "Learn how to profile Dart and Flutter apps using DevTools CPU Profiler, Memory snapshots, and timeline events to find bottlenecks."
+description: "Profile Dart and Flutter apps using DevTools CPU Profiler, Memory snapshots, and timeline events."
 sidebar:
   order: 3
 ---

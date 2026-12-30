@@ -1,6 +1,6 @@
 ---
 title: "Implicit Interfaces"
-description: "Every class implicitly defines an interface. No separate interface definition needed. Supports multiple interface implementation. Definition..."
+description: "Learn how every Dart class implicitly defines an interface and supports implementing multiple contracts."
 sidebar:
   order: 6
 ---

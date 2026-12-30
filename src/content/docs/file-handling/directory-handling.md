@@ -1,6 +1,6 @@
 ---
 title: "Directory Handling in Dart"
-description: "Working with directories is an essential part of file system management. In Dart, the dart:io library provides a set of tools for creating, listing..."
+description: "Create, list, walk, and delete directories using Dart's Directory class."
 sidebar:
   order: 6
 ---

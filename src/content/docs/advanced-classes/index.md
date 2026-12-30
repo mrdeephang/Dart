@@ -1,6 +1,6 @@
 ---
 title: "Advanced Classes"
-description: "Dart provides sophisticated class mechanisms that go beyond basic object-oriented programming. These features enable powerful patterns for code reuse..."
+description: "Explore advanced Dart class features including inheritance, mixins, generics, enums, and Dart 3 modifiers."
 ---
 Dart provides sophisticated class mechanisms that go beyond basic object-oriented programming. These features enable powerful patterns for code reuse, type safety, and flexible object creation.
 

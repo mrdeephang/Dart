@@ -1,6 +1,6 @@
 ---
 title: "Const Objects & Compile-Time Constants"
-description: "Compile-Time Constants are values determined during compilation. Created using const keyword for immutable values. More efficient than regular objects..."
+description: "Reduce memory allocations and rebuild work using const values and canonicalized constructors."
 sidebar:
   order: 2
 ---

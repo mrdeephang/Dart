@@ -1,6 +1,6 @@
 ---
 title: "Maps in Dart"
-description: "A Map in Dart is a collection of key-value pairs where each key is unique, and each key maps to exactly one value. Maps are often used to store related..."
+description: "Store and look up key-value pairs efficiently using HashMap, LinkedHashMap, and SplayTreeMap."
 sidebar:
   order: 4
 ---

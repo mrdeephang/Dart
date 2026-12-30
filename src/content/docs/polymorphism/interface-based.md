@@ -1,6 +1,6 @@
 ---
 title: "Interface-based Polymorphism"
-description: "Implicit Interfaces: All classes define interfaces Multiple Inheritance: Implement many interfaces Loose Coupling: Code to interfaces not implementations"
+description: "Program against shared interfaces using implements so unrelated classes can be swapped cleanly."
 sidebar:
   order: 2
 ---

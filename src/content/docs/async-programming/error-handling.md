@@ -1,6 +1,6 @@
 ---
 title: "Error Handling in Asynchronous Dart"
-description: "Error handling in asynchronous Dart is crucial for building robust applications that can gracefully handle unexpected situations, such as network..."
+description: "Catch and recover from asynchronous failures cleanly using try-catch blocks with async and await."
 sidebar:
   order: 3
 ---

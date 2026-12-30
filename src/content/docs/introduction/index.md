@@ -1,6 +1,6 @@
 ---
 title: "Introduction to Dart"
-description: "Dart is an open-source, general-purpose programming language developed by Google. It was unveiled for the first time at the GOTO conference in 2011..."
+description: "Get started with Dart, explore its core strengths, and run your first snippet right in the browser."
 ---
 Dart is an open-source, general-purpose programming language developed by Google. It was unveiled for the first time at the GOTO conference in 2011. Designed for building web, server, and mobile applications, Dart is a versatile language that supports both frontend and backend development. It's particularly renowned for being the programming language behind Flutter, Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase.
 

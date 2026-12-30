@@ -1,6 +1,6 @@
 ---
 title: "Dart 3 Records & Patterns"
-description: "Records are a new primitive type in Dart 3 that enable lightweight data grouping without requiring class definitions. They provide an elegant syntax..."
+description: "Bundle multiple values lightly and match structured data cleanly using Dart 3 records and patterns."
 ---
 Records are a new primitive type in Dart 3 that enable lightweight data grouping without requiring class definitions. They provide an elegant syntax for bundling multiple values together, especially useful for returning multiple values from functions and working with pattern matching.
 

@@ -1,6 +1,6 @@
 ---
 title: "Map Entries in Dart"
-description: "In Dart, a Map is a collection of key-value pairs where each key is unique and maps to a specific value. The Map class provides methods to work with..."
+description: "Iterate, add, update, and remove key-value pairs cleanly using Map.entries and MapEntry."
 sidebar:
   order: 5
 ---

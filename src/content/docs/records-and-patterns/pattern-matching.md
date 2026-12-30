@@ -1,6 +1,6 @@
 ---
 title: "Pattern Matching with Records"
-description: "Record Patterns work in switch and if-case statements Enables declarative data extraction Supports nested pattern matching Compiler checks for..."
+description: "Match record shapes and bind values cleanly inside switch and if-case statements."
 sidebar:
   order: 4
 ---

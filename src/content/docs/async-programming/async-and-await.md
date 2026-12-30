@@ -1,6 +1,6 @@
 ---
 title: "Async and Await in Dart"
-description: "Asynchronous programming is a powerful feature in Dart, allowing you to write code that doesn't block the execution of other operations while waiting..."
+description: "Write readable asynchronous Dart code using async functions and await expressions without blocking execution."
 sidebar:
   order: 2
 ---

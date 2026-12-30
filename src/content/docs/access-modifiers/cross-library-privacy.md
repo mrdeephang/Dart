@@ -1,6 +1,6 @@
 ---
 title: "Cross-library Privacy"
-description: "Library Boundaries: Privacy enforcement Exports: Controlling what's exposed Hiding Implementation: src/ convention Package Design: Public vs private APIs"
+description: "Control what packages expose using export rules, library boundaries, and the internal src convention."
 sidebar:
   order: 3
 ---

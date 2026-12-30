@@ -1,6 +1,6 @@
 ---
 title: "Getters and Setters"
-description: "Getters and setters provide controlled access to class properties in Dart. They allow you to define computed properties and add validation logic while..."
+description: "Control property access, computed fields, and validation using getters and setters in Dart classes."
 ---
 Getters and setters provide controlled access to class properties in Dart. They allow you to define computed properties and add validation logic while maintaining a field-like syntax. Dart provides both default implementations and custom implementations for fine-grained control.
 

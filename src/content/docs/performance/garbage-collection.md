@@ -1,6 +1,6 @@
 ---
 title: "Garbage Collection in Dart"
-description: "Garbage Collection automatically manages memory allocation/reclamation. Dart uses generational GC with young/old space. No stop-the-world pauses..."
+description: "Learn how Dart's generational garbage collector manages short-lived and long-lived objects."
 sidebar:
   order: 1
 ---

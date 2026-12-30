@@ -1,6 +1,6 @@
 ---
 title: "Streams in Dart"
-description: "In Dart, a Stream is a sequence of asynchronous events. While a Future represents a single value that will be available in the future, a Stream is..."
+description: "Process sequences of asynchronous events over time with Dart Streams and await for loops."
 sidebar:
   order: 5
 ---

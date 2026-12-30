@@ -1,6 +1,6 @@
 ---
 title: "Running Your First Flutter App"
-description: "Default counter app demonstrates core concepts Supports multiple run targets Introduces development workflow Definition: Device selection Definition..."
+description: "Launch your first Flutter app on an emulator, simulator, or physical device using flutter run."
 sidebar:
   order: 7
 ---

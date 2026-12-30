@@ -1,6 +1,6 @@
 ---
 title: "Writing Files in Dart"
-description: "In Dart, files can be written in either text or binary format. The dart:io library provides classes and methods for creating, writing to, and appending..."
+description: "Create, overwrite, and append text or binary bytes to files safely with dart:io."
 sidebar:
   order: 2
 ---

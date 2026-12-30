@@ -1,6 +1,6 @@
 ---
 title: "Named Records"
-description: "Field Names make records self-documenting Can mix positional and named fields Type inference works with named fields Better readability than positional..."
+description: "Add self-documenting named fields alongside positional fields in Dart 3 records."
 sidebar:
   order: 2
 ---

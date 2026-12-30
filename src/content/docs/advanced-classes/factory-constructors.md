@@ -1,6 +1,6 @@
 ---
 title: "Factory Constructors"
-description: "Factories control instance creation. Can return existing instances. Implement design patterns. More flexible than generative constructors. Definition..."
+description: "Control object creation with factory constructors to return cached instances, singletons, or subtypes."
 sidebar:
   order: 11
 ---

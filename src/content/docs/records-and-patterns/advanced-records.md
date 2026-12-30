@@ -1,6 +1,6 @@
 ---
 title: "Advanced Record Usage"
-description: "Performance Characteristics: Stack vs heap allocation JSON Serialization: Conversion patterns API Design: When to use records vs classes Limitations..."
+description: "Combine records with JSON parsing, collection helpers, and typed function signatures."
 sidebar:
   order: 5
 ---

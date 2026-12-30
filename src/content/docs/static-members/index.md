@@ -1,6 +1,6 @@
 ---
 title: "Static Members"
-description: "Static members belong to the class itself rather than instances of the class. They provide functionality and data that is shared across all instances..."
+description: "Share class-level state and utility functions across all instances using static members."
 ---
 Static members belong to the class itself rather than instances of the class. They provide functionality and data that is shared across all instances and can be accessed without creating an object. Dart supports static variables, methods, and initialization logic.
 

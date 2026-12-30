@@ -1,6 +1,6 @@
 ---
 title: "Public and Private Members"
-description: "Public Members: Visible to all code (default) Private Members: Visible only within library (underscore prefix) Applies to class fields, methods..."
+description: "Learn how Dart uses the underscore prefix to mark private fields, methods, and top-level members."
 sidebar:
   order: 1
 ---

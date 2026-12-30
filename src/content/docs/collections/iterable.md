@@ -1,6 +1,6 @@
 ---
 title: "Iterable in Dart"
-description: "In Dart, the Iterable interface represents a collection of elements that can be accessed sequentially. It forms the foundation for various collection..."
+description: "Traverse and lazily transform sequences using the Iterable interface with map, where, and fold."
 sidebar:
   order: 6
 ---

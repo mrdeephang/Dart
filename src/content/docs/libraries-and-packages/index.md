@@ -1,6 +1,6 @@
 ---
 title: "Libraries and Packages"
-description: "Dart's library system organizes code into reusable components, while packages distribute these libraries with dependencies. This ecosystem enables code..."
+description: "Organize Dart code into reusable libraries and manage third-party packages from pub.dev."
 ---
 Dart's library system organizes code into reusable components, while packages distribute these libraries with dependencies. This ecosystem enables code sharing, modular architecture, and dependency management through pub.dev.
 
