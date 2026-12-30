@@ -25,9 +25,9 @@ void main() {
 
 Dart provides concise operators for working with nullable expressions safely:
 
-- `?.` — Conditional member access (returns `null` if the receiver is `null`)
-- `??` — Fallback value if the left side is `null`
-- `??=` — Assign only if the variable is currently `null`
+- `?.`: Conditional member access (returns `null` if the receiver is `null`)
+- `??`: Fallback value if the left side is `null`
+- `??=`: Assign only if the variable is currently `null`
 
 ```dart live title="main.dart"
 void main() {
@@ -89,10 +89,10 @@ void main() {
 
 Type arguments clearly distinguish whether a collection itself can be `null` versus whether its elements can be `null`:
 
-- `List<int>` — non-null list of non-null ints
-- `List<int?>` — non-null list that can contain `null` elements
-- `List<int>?` — nullable list of non-null ints
-- `Map<String, int>` — lookup `map['missing']` always returns `int?`!
+- `List<int>`: non-null list of non-null ints
+- `List<int?>`: non-null list that can contain `null` elements
+- `List<int>?`: nullable list of non-null ints
+- `Map<String, int>`: lookup `map['missing']` always returns `int?`!
 
 ```dart live title="main.dart"
 void main() {

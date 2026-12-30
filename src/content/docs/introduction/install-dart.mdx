@@ -33,15 +33,15 @@ This guide walks through installing the Dart SDK on Windows, macOS, and Linux so
   <TabItem label="Windows">
     The fastest way to install Dart on Windows is with **Chocolatey** or by downloading the SDK archive directly:
 
-    **Option A — Chocolatey (Admin PowerShell):**
+    **Option A, Chocolatey (Admin PowerShell):**
     ```powershell
     choco install dart-sdk
     ```
 
-    **Option B — Manual Archive:**
+    **Option B, Manual Archive:**
     1. Download the latest Windows SDK zip from the [Dart SDK archive](https://dart.dev/get-dart/archive).
     2. Extract it to a permanent folder such as `C:\Dart`.
-    3. Open **Edit the system environment variables** → **Environment Variables** → edit **Path** and add `C:\Dart\dart-sdk\bin`.
+    3. Open **Edit the system environment variables**, select **Environment Variables**, edit **Path**, and add `C:\Dart\dart-sdk\bin`.
     4. Open a fresh terminal window so the updated `PATH` takes effect.
   </TabItem>
   <TabItem label="Linux (Debian/Ubuntu)">
@@ -71,7 +71,7 @@ dart --version
 ```
 
 <Aside type="tip">
-  If you already installed the **Flutter SDK**, Dart comes bundled inside it—you do not need a separate Dart SDK installation unless you want standalone CLI tooling.
+  If you already installed the **Flutter SDK**, Dart comes bundled inside it, so you do not need a separate Dart SDK installation unless you want standalone CLI tooling.
 </Aside>
 
 ## Next Steps

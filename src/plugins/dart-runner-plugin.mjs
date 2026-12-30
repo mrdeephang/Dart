@@ -27,7 +27,7 @@ export function dartRunnerPlugin() {
                   class: 'dart-runner-btn dart-runner-btn--primary',
                   'data-dart-run': '',
                 },
-                '▶ Run in DartPad',
+                'Run Code',
               ),
             ]),
           ]),

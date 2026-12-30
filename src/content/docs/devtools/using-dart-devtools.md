@@ -52,4 +52,4 @@ void main() {
 }
 ```
 
-> **Tip:** Keep the DevTools **Logging** and **Memory** views open during long-running tests—unexpected object growth or high-frequency log noise is easy to spot early.
+> **Tip:** Keep the DevTools **Logging** and **Memory** views open during long-running tests, because unexpected object growth or high-frequency log noise is easy to spot early.

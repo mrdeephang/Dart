@@ -19,6 +19,13 @@ The language comes equipped with a comprehensive set of standard libraries that 
 ## Tooling
 Dart supports powerful tools that make development fluid and productive, including DartPad for trying out Dart code in an interactive way, and Dart DevTools for debugging and analyzing Dart applications.
 
+```dart live title="main.dart"
+void main() {
+  const language = 'Dart';
+  print('Hello, $language!');
+}
+```
+
 ## Installation and Setup
 Dart can be installed standalone via the Dart SDK or as part of the Flutter SDK, which includes Dart by default. This flexibility allows developers to choose the setup that best fits their project needs, whether they are building a server-side application with Dart or a full-featured mobile application with Flutter.
 

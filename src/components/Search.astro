@@ -33,7 +33,7 @@ const isDev = import.meta.env.DEV;
             <input
               type="search"
               data-dev-search-input
-              placeholder="Search Dart lessons (e.g. Isolates, Null Safety, Records)…"
+              placeholder="Search Dart lessons (e.g. Isolates, Null Safety, Records)..."
               autocomplete="off"
             />
             <div class="dev-search-results" data-dev-search-results />
@@ -56,7 +56,7 @@ const isDev = import.meta.env.DEV;
           if (!openBtn || !(shortcut instanceof HTMLElement)) return;
           const platformKey = shortcut.querySelector('kbd');
           if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.userAgent)) {
-            platformKey.textContent = '⌘';
+            platformKey.textContent = 'Cmd';
             openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
           }
           shortcut.style.display = '';

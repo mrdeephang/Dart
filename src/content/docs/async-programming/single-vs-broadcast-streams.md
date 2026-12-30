@@ -223,4 +223,4 @@ Understanding the difference between Single Subscription Streams and Broadcast S
 
 - **Broadcast Streams**, on the other hand, allow multiple listeners to subscribe simultaneously, making them suitable for real-time notifications and scenarios where the same data needs to be shared across different parts of an application. Broadcast Streams provide flexibility in event propagation but come with limitations such as not caching events and potential overhead from managing multiple listeners.
 
-By selecting the appropriate stream type based on your application's needs—whether it's for single, linear processing or for broadcasting events to multiple listeners—you can ensure efficient and effective asynchronous data handling, leading to a more robust and responsive application.
+By selecting the appropriate stream type based on your application's needs, whether it's for single, linear processing or for broadcasting events to multiple listeners, you can ensure efficient and effective asynchronous data handling, leading to a more robust and responsive application.

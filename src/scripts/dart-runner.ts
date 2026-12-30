@@ -43,7 +43,7 @@ class DartRunnerElement extends HTMLElement {
 
         const status = document.createElement('div');
         status.className = 'dart-runner-status';
-        status.textContent = 'Loading DartPad with this example…';
+        status.textContent = 'Loading DartPad with this example...';
 
         const iframe = document.createElement('iframe');
         iframe.className = 'dart-runner-iframe';
@@ -100,7 +100,7 @@ class DartRunnerElement extends HTMLElement {
         runBtn.classList.remove('dart-runner-btn--primary');
         runBtn.classList.add('dart-runner-btn--secondary');
       } else {
-        runBtn.textContent = '▶ Run in DartPad';
+        runBtn.textContent = 'Run Code';
         runBtn.classList.remove('dart-runner-btn--secondary');
         runBtn.classList.add('dart-runner-btn--primary');
       }

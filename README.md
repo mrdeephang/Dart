@@ -12,14 +12,14 @@ Interactive documentation website for learning Dart and Flutter fundamentals, bu
 
 ## Project Structure
 
-- `src/content/docs/` — Markdown & MDX documentation lessons ordered by curriculum topic
-- `src/plugins/dart-runner-plugin.mjs` — Expressive Code plugin wrapping ```` ```dart live ```` blocks with the interactive DartPad bar
-- `src/scripts/dart-runner.ts` — Custom `<dart-runner>` element for lazy-loading DartPad embeds on demand
-- `src/components/Head.astro` — SEO OpenGraph, JSON-LD, and script injection
-- `src/pages/llms.txt.ts` & `src/pages/llms-full.txt.ts` — LLM-friendly curriculum endpoints
-- `src/styles/custom.css` — Dart theme palette and DartPad runner styles
-- `public/` — Static assets (`favicon.png`, `apple-touch-icon.png`, `robots.txt`, `images/og-default.png`)
-- `vercel.json` — Security headers, asset caching, and legacy URL `301` redirects
+- `src/content/docs/`: Markdown & MDX documentation lessons ordered by curriculum topic
+- `src/plugins/dart-runner-plugin.mjs`: Expressive Code plugin wrapping ```` ```dart live ```` blocks with the interactive DartPad bar
+- `src/scripts/dart-runner.ts`: Custom `<dart-runner>` element for lazy-loading DartPad embeds on demand
+- `src/components/Head.astro`: SEO OpenGraph, JSON-LD, and script injection
+- `src/pages/llms.txt.ts` & `src/pages/llms-full.txt.ts`: LLM-friendly curriculum endpoints
+- `src/styles/custom.css`: Dart theme palette and DartPad runner styles
+- `public/`: Static assets (`favicon.png`, `apple-touch-icon.png`, `images/og-default.png`)
+- `vercel.json`: Security headers, asset caching, and legacy URL `301` redirects
 
 ## Local Development
 
