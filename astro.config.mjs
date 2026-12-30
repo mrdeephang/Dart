@@ -18,13 +18,13 @@ export default defineConfig({
   },
   integrations: [
     starlight({
-      title: 'Learn Dart',
+      title: 'Dart',
       description:
         'Learn Dart programming from fundamentals to Dart 3 records, async programming, isolates, and Flutter readiness with interactive DartPad examples.',
       favicon: '/favicon.png',
       logo: {
         src: './src/assets/dart-icon.png',
-        alt: 'Learn Dart',
+        alt: 'Dart',
       },
       customCss: ['./src/styles/custom.css'],
       components: {
@@ -44,12 +44,12 @@ export default defineConfig({
       sidebar: [
         {
           label: '1. Introduction',
-          autogenerate: { directory: 'introduction' },
+          items: [{ autogenerate: { directory: 'introduction' } }],
         },
         {
           label: '2. Control Flow & Exceptions',
           collapsed: true,
-          autogenerate: { directory: 'control-flow' },
+          items: [{ autogenerate: { directory: 'control-flow' } }],
         },
         {
           label: '3. Functions',
@@ -58,7 +58,7 @@ export default defineConfig({
         {
           label: '4. Collections',
           collapsed: true,
-          autogenerate: { directory: 'collections' },
+          items: [{ autogenerate: { directory: 'collections' } }],
         },
         {
           label: '5. Null Safety',
@@ -67,62 +67,62 @@ export default defineConfig({
         {
           label: '6. Access Modifiers',
           collapsed: true,
-          autogenerate: { directory: 'access-modifiers' },
+          items: [{ autogenerate: { directory: 'access-modifiers' } }],
         },
         {
           label: '7. Getters & Setters',
           collapsed: true,
-          autogenerate: { directory: 'getters-and-setters' },
+          items: [{ autogenerate: { directory: 'getters-and-setters' } }],
         },
         {
           label: '8. Static Members',
           collapsed: true,
-          autogenerate: { directory: 'static-members' },
+          items: [{ autogenerate: { directory: 'static-members' } }],
         },
         {
           label: '9. Advanced Classes',
           collapsed: true,
-          autogenerate: { directory: 'advanced-classes' },
+          items: [{ autogenerate: { directory: 'advanced-classes' } }],
         },
         {
           label: '10. Polymorphism',
           collapsed: true,
-          autogenerate: { directory: 'polymorphism' },
+          items: [{ autogenerate: { directory: 'polymorphism' } }],
         },
         {
           label: '11. Dart 3 Records & Patterns',
           collapsed: true,
-          autogenerate: { directory: 'records-and-patterns' },
+          items: [{ autogenerate: { directory: 'records-and-patterns' } }],
         },
         {
           label: '12. Async & Isolates',
           collapsed: true,
-          autogenerate: { directory: 'async-programming' },
+          items: [{ autogenerate: { directory: 'async-programming' } }],
         },
         {
           label: '13. Libraries & Packages',
           collapsed: true,
-          autogenerate: { directory: 'libraries-and-packages' },
+          items: [{ autogenerate: { directory: 'libraries-and-packages' } }],
         },
         {
           label: '14. File Handling (dart:io)',
           collapsed: true,
-          autogenerate: { directory: 'file-handling' },
+          items: [{ autogenerate: { directory: 'file-handling' } }],
         },
         {
           label: '15. Memory & Performance',
           collapsed: true,
-          autogenerate: { directory: 'performance' },
+          items: [{ autogenerate: { directory: 'performance' } }],
         },
         {
           label: '16. DevTools & Debugging',
           collapsed: true,
-          autogenerate: { directory: 'devtools' },
+          items: [{ autogenerate: { directory: 'devtools' } }],
         },
         {
           label: '17. Introduction to Flutter',
           collapsed: true,
-          autogenerate: { directory: 'flutter' },
+          items: [{ autogenerate: { directory: 'flutter' } }],
         },
       ],
     }),

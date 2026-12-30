@@ -132,6 +132,56 @@ dart-runner .expressive-code .frame {
   letter-spacing: -0.025em;
 }
 
+.hero .sl-link-button.primary {
+  background: linear-gradient(135deg, #0175c2 0%, #0284c7 55%, #0ea5e9 100%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 0.875rem 1.5rem;
+  box-shadow: 0 6px 20px rgba(1, 117, 194, 0.35);
+  transition:
+    transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.2s ease;
+}
+
+.hero .sl-link-button.primary:hover {
+  color: #ffffff;
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(19, 185, 253, 0.42);
+}
+
+.hero .sl-link-button.primary:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 14px rgba(1, 117, 194, 0.32);
+}
+
+.hero .sl-link-button.primary:focus-visible {
+  outline: 2px solid #13b9fd;
+  outline-offset: 3px;
+}
+
+.hero .sl-link-button.primary svg {
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero .sl-link-button.primary:hover svg {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .sl-link-button.primary,
+  .hero .sl-link-button.primary svg {
+    transition: none;
+  }
+  .hero .sl-link-button.primary:hover,
+  .hero .sl-link-button.primary:hover svg {
+    transform: none;
+  }
+}
+
 /* Search Modal Polish (Production Pagefind) */
 #starlight__search mark {
   background-color: var(--sl-color-accent-low) !important;
