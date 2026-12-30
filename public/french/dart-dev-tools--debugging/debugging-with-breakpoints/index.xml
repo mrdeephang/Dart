@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Debugging with Breakpoints on dart-tutorial.dev</title>
-    <link>http://localhost:64752/french/dart-dev-tools--debugging/debugging-with-breakpoints/</link>
+    <link>http://localhost:1313/french/dart-dev-tools--debugging/debugging-with-breakpoints/</link>
     <description>Recent content in Debugging with Breakpoints on dart-tutorial.dev</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <atom:link href="http://localhost:64752/french/dart-dev-tools--debugging/debugging-with-breakpoints/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/french/dart-dev-tools--debugging/debugging-with-breakpoints/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
