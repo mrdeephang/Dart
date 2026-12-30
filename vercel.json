@@ -1,0 +1,2171 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/_astro/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/english/access-modifier-in-dart-classes/best-practices/",
+      "destination": "/access-modifiers/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/best-practices",
+      "destination": "/access-modifiers/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/best-practices/",
+      "destination": "/access-modifiers/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/best-practices",
+      "destination": "/access-modifiers/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/file-level-privacy",
+      "destination": "/access-modifiers/file-level-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/file-level-privacy/",
+      "destination": "/access-modifiers/file-level-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/file-level-privacy",
+      "destination": "/access-modifiers/file-level-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/file-level-privacy/",
+      "destination": "/access-modifiers/file-level-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/privacy-across-libraries/",
+      "destination": "/access-modifiers/cross-library-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/privacy-across-libraries",
+      "destination": "/access-modifiers/cross-library-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/privacy-across-libraries",
+      "destination": "/access-modifiers/cross-library-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/privacy-across-libraries/",
+      "destination": "/access-modifiers/cross-library-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/public-and-private-_/",
+      "destination": "/access-modifiers/public-and-private/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/public-and-private-_",
+      "destination": "/access-modifiers/public-and-private/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/public-and-private-_",
+      "destination": "/access-modifiers/public-and-private/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/public-and-private-_/",
+      "destination": "/access-modifiers/public-and-private/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes/",
+      "destination": "/access-modifiers/",
+      "permanent": true
+    },
+    {
+      "source": "/english/access-modifier-in-dart-classes",
+      "destination": "/access-modifiers/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes/",
+      "destination": "/access-modifiers/",
+      "permanent": true
+    },
+    {
+      "source": "/access-modifier-in-dart-classes",
+      "destination": "/access-modifiers/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/abstract-classes/_index-",
+      "destination": "/advanced-classes/abstract-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/abstract-classes/_index-/",
+      "destination": "/advanced-classes/abstract-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/abstract-classes/_index-",
+      "destination": "/advanced-classes/abstract-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/abstract-classes/_index-/",
+      "destination": "/advanced-classes/abstract-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/abstract-classes/",
+      "destination": "/advanced-classes/abstract-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/abstract-classes",
+      "destination": "/advanced-classes/abstract-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/const-constructors/_index-/",
+      "destination": "/advanced-classes/const-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/const-constructors/_index-",
+      "destination": "/advanced-classes/const-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/const-constructors/_index-/",
+      "destination": "/advanced-classes/const-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/const-constructors/_index-",
+      "destination": "/advanced-classes/const-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/const-constructors",
+      "destination": "/advanced-classes/const-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/const-constructors/",
+      "destination": "/advanced-classes/const-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/enums/",
+      "destination": "/advanced-classes/enums/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/enums",
+      "destination": "/advanced-classes/enums/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/extension-methods/",
+      "destination": "/advanced-classes/extension-methods/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/extension-methods",
+      "destination": "/advanced-classes/extension-methods/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/factory-constructors/",
+      "destination": "/advanced-classes/factory-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/factory-constructors",
+      "destination": "/advanced-classes/factory-constructors/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/generics",
+      "destination": "/advanced-classes/generics/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/generics/",
+      "destination": "/advanced-classes/generics/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/inheritance/_index-/",
+      "destination": "/advanced-classes/inheritance/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/inheritance/_index-",
+      "destination": "/advanced-classes/inheritance/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/inheritance/_index-",
+      "destination": "/advanced-classes/inheritance/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/inheritance/_index-/",
+      "destination": "/advanced-classes/inheritance/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/inheritance/",
+      "destination": "/advanced-classes/inheritance/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/inheritance",
+      "destination": "/advanced-classes/inheritance/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/interface-classes-new-feature/",
+      "destination": "/advanced-classes/interface-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/interface-classes-new-feature",
+      "destination": "/advanced-classes/interface-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/interface-classes-new-feature/",
+      "destination": "/advanced-classes/interface-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/interface-classes-new-feature",
+      "destination": "/advanced-classes/interface-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/interfaces-implicit-class-contracts",
+      "destination": "/advanced-classes/implicit-interfaces/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/interfaces-implicit-class-contracts/",
+      "destination": "/advanced-classes/implicit-interfaces/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/interfaces-implicit-class-contracts",
+      "destination": "/advanced-classes/implicit-interfaces/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/interfaces-implicit-class-contracts/",
+      "destination": "/advanced-classes/implicit-interfaces/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/mixins",
+      "destination": "/advanced-classes/mixins/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/mixins/",
+      "destination": "/advanced-classes/mixins/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/object-identity--equality",
+      "destination": "/advanced-classes/object-identity-and-equality/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/object-identity--equality/",
+      "destination": "/advanced-classes/object-identity-and-equality/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/object-identity--equality",
+      "destination": "/advanced-classes/object-identity-and-equality/",
+      "permanent": true
+    },
+    {
+      "source": "/advanced-classes/object-identity--equality/",
+      "destination": "/advanced-classes/object-identity-and-equality/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/sealed-classes",
+      "destination": "/advanced-classes/sealed-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/sealed-classes/",
+      "destination": "/advanced-classes/sealed-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes/",
+      "destination": "/advanced-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/advanced-classes",
+      "destination": "/advanced-classes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/async-and-await-in-dart",
+      "destination": "/async-programming/async-and-await/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/async-and-await-in-dart/",
+      "destination": "/async-programming/async-and-await/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/async-and-await-in-dart/",
+      "destination": "/async-programming/async-and-await/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/async-and-await-in-dart",
+      "destination": "/async-programming/async-and-await/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/best-practices-for-asynchronous-programming-in-dart/",
+      "destination": "/async-programming/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/best-practices-for-asynchronous-programming-in-dart",
+      "destination": "/async-programming/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/best-practices-for-asynchronous-programming-in-dart",
+      "destination": "/async-programming/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/best-practices-for-asynchronous-programming-in-dart/",
+      "destination": "/async-programming/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/error-handling-in-asynchronous-dart",
+      "destination": "/async-programming/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/error-handling-in-asynchronous-dart/",
+      "destination": "/async-programming/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/error-handling-in-asynchronous-dart",
+      "destination": "/async-programming/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/error-handling-in-asynchronous-dart/",
+      "destination": "/async-programming/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/future-in-dart",
+      "destination": "/async-programming/future/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/future-in-dart/",
+      "destination": "/async-programming/future/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/future-in-dart",
+      "destination": "/async-programming/future/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/future-in-dart/",
+      "destination": "/async-programming/future/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/handling-concurrent-asynchronous-operations/",
+      "destination": "/async-programming/concurrent-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/handling-concurrent-asynchronous-operations",
+      "destination": "/async-programming/concurrent-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/handling-concurrent-asynchronous-operations",
+      "destination": "/async-programming/concurrent-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/handling-concurrent-asynchronous-operations/",
+      "destination": "/async-programming/concurrent-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/isolates-in-dart",
+      "destination": "/async-programming/isolates/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/isolates-in-dart/",
+      "destination": "/async-programming/isolates/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/isolates-in-dart",
+      "destination": "/async-programming/isolates/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/isolates-in-dart/",
+      "destination": "/async-programming/isolates/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/microtasks-and-event-loops-in-dart/",
+      "destination": "/async-programming/microtasks-and-event-loops/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/microtasks-and-event-loops-in-dart",
+      "destination": "/async-programming/microtasks-and-event-loops/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/microtasks-and-event-loops-in-dart",
+      "destination": "/async-programming/microtasks-and-event-loops/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/microtasks-and-event-loops-in-dart/",
+      "destination": "/async-programming/microtasks-and-event-loops/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/single-subscription-vs.-broadcast-streams/",
+      "destination": "/async-programming/single-vs-broadcast-streams/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/single-subscription-vs.-broadcast-streams",
+      "destination": "/async-programming/single-vs-broadcast-streams/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/single-subscription-vs.-broadcast-streams/",
+      "destination": "/async-programming/single-vs-broadcast-streams/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/single-subscription-vs.-broadcast-streams",
+      "destination": "/async-programming/single-vs-broadcast-streams/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/stream-in-dart/",
+      "destination": "/async-programming/streams/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/stream-in-dart",
+      "destination": "/async-programming/streams/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/stream-in-dart/",
+      "destination": "/async-programming/streams/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/stream-in-dart",
+      "destination": "/async-programming/streams/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/using-completer-in-dart",
+      "destination": "/async-programming/completer/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/using-completer-in-dart/",
+      "destination": "/async-programming/completer/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/using-completer-in-dart/",
+      "destination": "/async-programming/completer/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/using-completer-in-dart",
+      "destination": "/async-programming/completer/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming",
+      "destination": "/async-programming/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart--asynchronouse-programming/",
+      "destination": "/async-programming/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming",
+      "destination": "/async-programming/",
+      "permanent": true
+    },
+    {
+      "source": "/dart--asynchronouse-programming/",
+      "destination": "/async-programming/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/-collection-types-and-operations",
+      "destination": "/collections/collection-types-and-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/-collection-types-and-operations/",
+      "destination": "/collections/collection-types-and-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/-collection-types-and-operations",
+      "destination": "/collections/collection-types-and-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/-collection-types-and-operations/",
+      "destination": "/collections/collection-types-and-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/iterable-in-dart/",
+      "destination": "/collections/iterable/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/iterable-in-dart",
+      "destination": "/collections/iterable/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/iterable-in-dart/",
+      "destination": "/collections/iterable/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/iterable-in-dart",
+      "destination": "/collections/iterable/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/list-and-set-literals/",
+      "destination": "/collections/list-and-set-literals/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/list-and-set-literals",
+      "destination": "/collections/list-and-set-literals/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/list-and-set-literals",
+      "destination": "/collections/list-and-set-literals/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/list-and-set-literals/",
+      "destination": "/collections/list-and-set-literals/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/lists/",
+      "destination": "/collections/lists/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/lists",
+      "destination": "/collections/lists/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/lists/",
+      "destination": "/collections/lists/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/lists",
+      "destination": "/collections/lists/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/map-entries/",
+      "destination": "/collections/map-entries/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/map-entries",
+      "destination": "/collections/map-entries/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/map-entries/",
+      "destination": "/collections/map-entries/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/map-entries",
+      "destination": "/collections/map-entries/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/maps",
+      "destination": "/collections/maps/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/maps/",
+      "destination": "/collections/maps/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/maps/",
+      "destination": "/collections/maps/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/maps",
+      "destination": "/collections/maps/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/performance-considerations/",
+      "destination": "/collections/performance-considerations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/performance-considerations",
+      "destination": "/collections/performance-considerations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/performance-considerations",
+      "destination": "/collections/performance-considerations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/performance-considerations/",
+      "destination": "/collections/performance-considerations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/queue-in-dart",
+      "destination": "/collections/queue/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/queue-in-dart/",
+      "destination": "/collections/queue/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/queue-in-dart",
+      "destination": "/collections/queue/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/queue-in-dart/",
+      "destination": "/collections/queue/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/sets/",
+      "destination": "/collections/sets/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/sets",
+      "destination": "/collections/sets/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/sets",
+      "destination": "/collections/sets/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/sets/",
+      "destination": "/collections/sets/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/spread-operator-and-collection-if",
+      "destination": "/collections/spread-operator-and-collection-if/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/spread-operator-and-collection-if/",
+      "destination": "/collections/spread-operator-and-collection-if/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/spread-operator-and-collection-if",
+      "destination": "/collections/spread-operator-and-collection-if/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/spread-operator-and-collection-if/",
+      "destination": "/collections/spread-operator-and-collection-if/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/where-in-dart/",
+      "destination": "/collections/where-filtering/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/where-in-dart",
+      "destination": "/collections/where-filtering/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/where-in-dart",
+      "destination": "/collections/where-filtering/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/where-in-dart/",
+      "destination": "/collections/where-filtering/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections",
+      "destination": "/collections/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-collections/",
+      "destination": "/collections/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections",
+      "destination": "/collections/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-collections/",
+      "destination": "/collections/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/break-and-continue-in-dart/",
+      "destination": "/control-flow/break-and-continue/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/break-and-continue-in-dart",
+      "destination": "/control-flow/break-and-continue/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/break-and-continue-in-dart",
+      "destination": "/control-flow/break-and-continue/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/break-and-continue-in-dart/",
+      "destination": "/control-flow/break-and-continue/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/conditional-statements",
+      "destination": "/control-flow/conditional-statements/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/conditional-statements/",
+      "destination": "/control-flow/conditional-statements/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/conditional-statements/",
+      "destination": "/control-flow/conditional-statements/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/conditional-statements",
+      "destination": "/control-flow/conditional-statements/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/exception-handling-in-dart",
+      "destination": "/control-flow/exception-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/exception-handling-in-dart/",
+      "destination": "/control-flow/exception-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/exception-handling-in-dart/",
+      "destination": "/control-flow/exception-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/exception-handling-in-dart",
+      "destination": "/control-flow/exception-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/loops-in-dart/",
+      "destination": "/control-flow/loops/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/loops-in-dart",
+      "destination": "/control-flow/loops/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/loops-in-dart",
+      "destination": "/control-flow/loops/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/loops-in-dart/",
+      "destination": "/control-flow/loops/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/switch-case-in-dart/",
+      "destination": "/control-flow/switch-case/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/switch-case-in-dart",
+      "destination": "/control-flow/switch-case/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/switch-case-in-dart/",
+      "destination": "/control-flow/switch-case/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/switch-case-in-dart",
+      "destination": "/control-flow/switch-case/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/ternary-operator-in-dart",
+      "destination": "/control-flow/ternary-operator/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/ternary-operator-in-dart/",
+      "destination": "/control-flow/ternary-operator/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/ternary-operator-in-dart",
+      "destination": "/control-flow/ternary-operator/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/ternary-operator-in-dart/",
+      "destination": "/control-flow/ternary-operator/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops/",
+      "destination": "/control-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-conditions-and-loops",
+      "destination": "/control-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops/",
+      "destination": "/control-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-conditions-and-loops",
+      "destination": "/control-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/debugging-with-breakpoints",
+      "destination": "/devtools/debugging-with-breakpoints/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/debugging-with-breakpoints/",
+      "destination": "/devtools/debugging-with-breakpoints/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/debugging-with-breakpoints/",
+      "destination": "/devtools/debugging-with-breakpoints/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/debugging-with-breakpoints",
+      "destination": "/devtools/debugging-with-breakpoints/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/linting-and-formatting",
+      "destination": "/devtools/linting-and-formatting/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/linting-and-formatting/",
+      "destination": "/devtools/linting-and-formatting/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/linting-and-formatting",
+      "destination": "/devtools/linting-and-formatting/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/linting-and-formatting/",
+      "destination": "/devtools/linting-and-formatting/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/logging/",
+      "destination": "/devtools/logging/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/logging",
+      "destination": "/devtools/logging/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/logging",
+      "destination": "/devtools/logging/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/logging/",
+      "destination": "/devtools/logging/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/using-dart-devtools",
+      "destination": "/devtools/using-dart-devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/using-dart-devtools/",
+      "destination": "/devtools/using-dart-devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/using-dart-devtools",
+      "destination": "/devtools/using-dart-devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/using-dart-devtools/",
+      "destination": "/devtools/using-dart-devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging/",
+      "destination": "/devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-dev-tools--debugging",
+      "destination": "/devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging",
+      "destination": "/devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-dev-tools--debugging/",
+      "destination": "/devtools/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/asynchronous-file-operations",
+      "destination": "/file-handling/async-file-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/asynchronous-file-operations/",
+      "destination": "/file-handling/async-file-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/asynchronous-file-operations/",
+      "destination": "/file-handling/async-file-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/asynchronous-file-operations",
+      "destination": "/file-handling/async-file-operations/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/deleting-files/",
+      "destination": "/file-handling/deleting-files/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/deleting-files",
+      "destination": "/file-handling/deleting-files/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/deleting-files/",
+      "destination": "/file-handling/deleting-files/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/deleting-files",
+      "destination": "/file-handling/deleting-files/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/directory-handling/",
+      "destination": "/file-handling/directory-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/directory-handling",
+      "destination": "/file-handling/directory-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/directory-handling/",
+      "destination": "/file-handling/directory-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/directory-handling",
+      "destination": "/file-handling/directory-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/error-handling",
+      "destination": "/file-handling/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/error-handling/",
+      "destination": "/file-handling/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/error-handling/",
+      "destination": "/file-handling/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/error-handling",
+      "destination": "/file-handling/error-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-attributes",
+      "destination": "/file-handling/file-attributes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-attributes/",
+      "destination": "/file-handling/file-attributes/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-attributes/",
+      "destination": "/file-handling/file-attributes/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-attributes",
+      "destination": "/file-handling/file-attributes/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-existence-check",
+      "destination": "/file-handling/file-existence/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-existence-check/",
+      "destination": "/file-handling/file-existence/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-existence-check",
+      "destination": "/file-handling/file-existence/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-existence-check/",
+      "destination": "/file-handling/file-existence/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-path-manipulation",
+      "destination": "/file-handling/path-manipulation/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-path-manipulation/",
+      "destination": "/file-handling/path-manipulation/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-path-manipulation/",
+      "destination": "/file-handling/path-manipulation/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-path-manipulation",
+      "destination": "/file-handling/path-manipulation/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-system-access",
+      "destination": "/file-handling/file-system-access/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/file-system-access/",
+      "destination": "/file-handling/file-system-access/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-system-access/",
+      "destination": "/file-handling/file-system-access/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/file-system-access",
+      "destination": "/file-handling/file-system-access/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/reading-files",
+      "destination": "/file-handling/reading-files/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/reading-files/",
+      "destination": "/file-handling/reading-files/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/reading-files/",
+      "destination": "/file-handling/reading-files/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/reading-files",
+      "destination": "/file-handling/reading-files/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/writing-files",
+      "destination": "/file-handling/writing-files/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/writing-files/",
+      "destination": "/file-handling/writing-files/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/writing-files",
+      "destination": "/file-handling/writing-files/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/writing-files/",
+      "destination": "/file-handling/writing-files/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling/",
+      "destination": "/file-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/dart-file-handling",
+      "destination": "/file-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling",
+      "destination": "/file-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/dart-file-handling/",
+      "destination": "/file-handling/",
+      "permanent": true
+    },
+    {
+      "source": "/english/functions-in-dart/",
+      "destination": "/functions/",
+      "permanent": true
+    },
+    {
+      "source": "/english/functions-in-dart",
+      "destination": "/functions/",
+      "permanent": true
+    },
+    {
+      "source": "/functions-in-dart",
+      "destination": "/functions/",
+      "permanent": true
+    },
+    {
+      "source": "/functions-in-dart/",
+      "destination": "/functions/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/best-practices/",
+      "destination": "/getters-and-setters/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/best-practices",
+      "destination": "/getters-and-setters/best-practices/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/custom-getters-and-setters/",
+      "destination": "/getters-and-setters/custom-getters-and-setters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/custom-getters-and-setters",
+      "destination": "/getters-and-setters/custom-getters-and-setters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/default-getters-and-setters",
+      "destination": "/getters-and-setters/default-getters-and-setters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/default-getters-and-setters/",
+      "destination": "/getters-and-setters/default-getters-and-setters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/lazy-getters/",
+      "destination": "/getters-and-setters/lazy-getters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/lazy-getters",
+      "destination": "/getters-and-setters/lazy-getters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/use-with-private-variables/",
+      "destination": "/getters-and-setters/private-variables/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/use-with-private-variables",
+      "destination": "/getters-and-setters/private-variables/",
+      "permanent": true
+    },
+    {
+      "source": "/getters-and-setters/use-with-private-variables",
+      "destination": "/getters-and-setters/private-variables/",
+      "permanent": true
+    },
+    {
+      "source": "/getters-and-setters/use-with-private-variables/",
+      "destination": "/getters-and-setters/private-variables/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters/",
+      "destination": "/getters-and-setters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/getters-and-setters",
+      "destination": "/getters-and-setters/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/basic-program",
+      "destination": "/introduction/basic-program/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/basic-program/",
+      "destination": "/introduction/basic-program/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/classes-and-objects/",
+      "destination": "/introduction/classes-and-objects/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/classes-and-objects",
+      "destination": "/introduction/classes-and-objects/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/comments/",
+      "destination": "/introduction/comments/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/comments",
+      "destination": "/introduction/comments/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/datatypes",
+      "destination": "/introduction/data-types/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/datatypes/",
+      "destination": "/introduction/data-types/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction/datatypes",
+      "destination": "/introduction/data-types/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction/datatypes/",
+      "destination": "/introduction/data-types/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/functions/",
+      "destination": "/introduction/functions-overview/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/functions",
+      "destination": "/introduction/functions-overview/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction/functions",
+      "destination": "/introduction/functions-overview/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction/functions/",
+      "destination": "/introduction/functions-overview/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/install-dart",
+      "destination": "/introduction/install-dart/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/install-dart/",
+      "destination": "/introduction/install-dart/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/strings-in-dart",
+      "destination": "/introduction/strings/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/strings-in-dart/",
+      "destination": "/introduction/strings/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction/strings-in-dart/",
+      "destination": "/introduction/strings/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction/strings-in-dart",
+      "destination": "/introduction/strings/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/variables",
+      "destination": "/introduction/variables/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/variables/",
+      "destination": "/introduction/variables/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction/",
+      "destination": "/introduction/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction",
+      "destination": "/introduction/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/-hot-reload-vs-hot-restart/",
+      "destination": "/flutter/hot-reload-vs-hot-restart/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/-hot-reload-vs-hot-restart",
+      "destination": "/flutter/hot-reload-vs-hot-restart/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/-hot-reload-vs-hot-restart",
+      "destination": "/flutter/hot-reload-vs-hot-restart/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/-hot-reload-vs-hot-restart/",
+      "destination": "/flutter/hot-reload-vs-hot-restart/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/creating-a-new-flutter-project/",
+      "destination": "/flutter/creating-a-project/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/creating-a-new-flutter-project",
+      "destination": "/flutter/creating-a-project/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/creating-a-new-flutter-project",
+      "destination": "/flutter/creating-a-project/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/creating-a-new-flutter-project/",
+      "destination": "/flutter/creating-a-project/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/installing-flutter-sdk/",
+      "destination": "/flutter/installing-flutter-sdk/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/installing-flutter-sdk",
+      "destination": "/flutter/installing-flutter-sdk/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/installing-flutter-sdk/",
+      "destination": "/flutter/installing-flutter-sdk/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/installing-flutter-sdk",
+      "destination": "/flutter/installing-flutter-sdk/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/running-your-first-flutter-app/",
+      "destination": "/flutter/running-your-first-app/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/running-your-first-flutter-app",
+      "destination": "/flutter/running-your-first-app/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/running-your-first-flutter-app/",
+      "destination": "/flutter/running-your-first-app/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/running-your-first-flutter-app",
+      "destination": "/flutter/running-your-first-app/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/setting-up-development-environment",
+      "destination": "/flutter/development-environment/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/setting-up-development-environment/",
+      "destination": "/flutter/development-environment/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/setting-up-development-environment",
+      "destination": "/flutter/development-environment/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/setting-up-development-environment/",
+      "destination": "/flutter/development-environment/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/understanding-flutter-project-structure",
+      "destination": "/flutter/project-structure/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/understanding-flutter-project-structure/",
+      "destination": "/flutter/project-structure/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/understanding-flutter-project-structure",
+      "destination": "/flutter/project-structure/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/understanding-flutter-project-structure/",
+      "destination": "/flutter/project-structure/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/what-is-flutter",
+      "destination": "/flutter/what-is-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/what-is-flutter/",
+      "destination": "/flutter/what-is-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/what-is-flutter",
+      "destination": "/flutter/what-is-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/what-is-flutter/",
+      "destination": "/flutter/what-is-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/why-use-flutter/",
+      "destination": "/flutter/why-use-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/why-use-flutter",
+      "destination": "/flutter/why-use-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/why-use-flutter/",
+      "destination": "/flutter/why-use-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/why-use-flutter",
+      "destination": "/flutter/why-use-flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter/",
+      "destination": "/flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/english/introduction-to-flutter",
+      "destination": "/flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter/",
+      "destination": "/flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/introduction-to-flutter",
+      "destination": "/flutter/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/creating-and-publishing-packages/",
+      "destination": "/libraries-and-packages/creating-and-publishing/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/creating-and-publishing-packages",
+      "destination": "/libraries-and-packages/creating-and-publishing/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/creating-and-publishing-packages/",
+      "destination": "/libraries-and-packages/creating-and-publishing/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/creating-and-publishing-packages",
+      "destination": "/libraries-and-packages/creating-and-publishing/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/custom-libraries/",
+      "destination": "/libraries-and-packages/custom-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/custom-libraries",
+      "destination": "/libraries-and-packages/custom-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/import-aliases/",
+      "destination": "/libraries-and-packages/import-aliases/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/import-aliases",
+      "destination": "/libraries-and-packages/import-aliases/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/importing-dart-libraries/",
+      "destination": "/libraries-and-packages/importing-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/importing-dart-libraries",
+      "destination": "/libraries-and-packages/importing-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/importing-dart-libraries",
+      "destination": "/libraries-and-packages/importing-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/importing-dart-libraries/",
+      "destination": "/libraries-and-packages/importing-libraries/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/packages-from-pub.dev",
+      "destination": "/libraries-and-packages/pub-dev-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/packages-from-pub.dev/",
+      "destination": "/libraries-and-packages/pub-dev-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/packages-from-pub.dev/",
+      "destination": "/libraries-and-packages/pub-dev-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/packages-from-pub.dev",
+      "destination": "/libraries-and-packages/pub-dev-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages",
+      "destination": "/libraries-and-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/",
+      "destination": "/libraries-and-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/show-and-hide-keywords",
+      "destination": "/libraries-and-packages/show-and-hide/",
+      "permanent": true
+    },
+    {
+      "source": "/english/libraries-and-packages/show-and-hide-keywords/",
+      "destination": "/libraries-and-packages/show-and-hide/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/show-and-hide-keywords/",
+      "destination": "/libraries-and-packages/show-and-hide/",
+      "permanent": true
+    },
+    {
+      "source": "/libraries-and-packages/show-and-hide-keywords",
+      "destination": "/libraries-and-packages/show-and-hide/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/benchmarking-and-optimization-tips",
+      "destination": "/performance/benchmarking-and-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/benchmarking-and-optimization-tips/",
+      "destination": "/performance/benchmarking-and-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/benchmarking-and-optimization-tips/",
+      "destination": "/performance/benchmarking-and-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/benchmarking-and-optimization-tips",
+      "destination": "/performance/benchmarking-and-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/const-objects-and-compile-time-constants",
+      "destination": "/performance/const-and-compile-time-constants/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/const-objects-and-compile-time-constants/",
+      "destination": "/performance/const-and-compile-time-constants/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/const-objects-and-compile-time-constants",
+      "destination": "/performance/const-and-compile-time-constants/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/const-objects-and-compile-time-constants/",
+      "destination": "/performance/const-and-compile-time-constants/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/garbage-collection-in-dart/",
+      "destination": "/performance/garbage-collection/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/garbage-collection-in-dart",
+      "destination": "/performance/garbage-collection/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/garbage-collection-in-dart",
+      "destination": "/performance/garbage-collection/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/garbage-collection-in-dart/",
+      "destination": "/performance/garbage-collection/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/performance-profiling-basics/",
+      "destination": "/performance/performance-profiling-basics/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/performance-profiling-basics",
+      "destination": "/performance/performance-profiling-basics/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/performance-profiling-basics",
+      "destination": "/performance/performance-profiling-basics/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/performance-profiling-basics/",
+      "destination": "/performance/performance-profiling-basics/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance/",
+      "destination": "/performance/",
+      "permanent": true
+    },
+    {
+      "source": "/english/memory-management--performance",
+      "destination": "/performance/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance",
+      "destination": "/performance/",
+      "permanent": true
+    },
+    {
+      "source": "/memory-management--performance/",
+      "destination": "/performance/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/advanced-record-usage",
+      "destination": "/records-and-patterns/advanced-records/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/advanced-record-usage/",
+      "destination": "/records-and-patterns/advanced-records/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/advanced-record-usage/",
+      "destination": "/records-and-patterns/advanced-records/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/advanced-record-usage",
+      "destination": "/records-and-patterns/advanced-records/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/named-records",
+      "destination": "/records-and-patterns/named-records/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/named-records/",
+      "destination": "/records-and-patterns/named-records/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/named-records/",
+      "destination": "/records-and-patterns/named-records/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/named-records",
+      "destination": "/records-and-patterns/named-records/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/pattern-matching-with-records/",
+      "destination": "/records-and-patterns/pattern-matching/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/pattern-matching-with-records",
+      "destination": "/records-and-patterns/pattern-matching/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/pattern-matching-with-records/",
+      "destination": "/records-and-patterns/pattern-matching/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/pattern-matching-with-records",
+      "destination": "/records-and-patterns/pattern-matching/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/record-decomposition/",
+      "destination": "/records-and-patterns/record-decomposition/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/record-decomposition",
+      "destination": "/records-and-patterns/record-decomposition/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/record-decomposition/",
+      "destination": "/records-and-patterns/record-decomposition/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/record-decomposition",
+      "destination": "/records-and-patterns/record-decomposition/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/record-syntax",
+      "destination": "/records-and-patterns/record-syntax/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/record-syntax/",
+      "destination": "/records-and-patterns/record-syntax/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/record-syntax/",
+      "destination": "/records-and-patterns/record-syntax/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/record-syntax",
+      "destination": "/records-and-patterns/record-syntax/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features",
+      "destination": "/records-and-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/english/new-features/",
+      "destination": "/records-and-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features/",
+      "destination": "/records-and-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/new-features",
+      "destination": "/records-and-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/english/null-safety-in-dart",
+      "destination": "/null-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/english/null-safety-in-dart/",
+      "destination": "/null-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/null-safety-in-dart",
+      "destination": "/null-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/null-safety-in-dart/",
+      "destination": "/null-safety/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/compile-time-vs-runtime-polymorphism/",
+      "destination": "/polymorphism/compile-time-vs-runtime/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/compile-time-vs-runtime-polymorphism",
+      "destination": "/polymorphism/compile-time-vs-runtime/",
+      "permanent": true
+    },
+    {
+      "source": "/polymorphism/compile-time-vs-runtime-polymorphism",
+      "destination": "/polymorphism/compile-time-vs-runtime/",
+      "permanent": true
+    },
+    {
+      "source": "/polymorphism/compile-time-vs-runtime-polymorphism/",
+      "destination": "/polymorphism/compile-time-vs-runtime/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/covariant-and-contravariant-types/",
+      "destination": "/polymorphism/covariant-and-contravariant-types/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/covariant-and-contravariant-types",
+      "destination": "/polymorphism/covariant-and-contravariant-types/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/interface-based-polymorphism/",
+      "destination": "/polymorphism/interface-based/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/interface-based-polymorphism",
+      "destination": "/polymorphism/interface-based/",
+      "permanent": true
+    },
+    {
+      "source": "/polymorphism/interface-based-polymorphism/",
+      "destination": "/polymorphism/interface-based/",
+      "permanent": true
+    },
+    {
+      "source": "/polymorphism/interface-based-polymorphism",
+      "destination": "/polymorphism/interface-based/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/overriding-and-dynamic-dispatch",
+      "destination": "/polymorphism/overriding-and-dynamic-dispatch/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/overriding-and-dynamic-dispatch/",
+      "destination": "/polymorphism/overriding-and-dynamic-dispatch/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism",
+      "destination": "/polymorphism/",
+      "permanent": true
+    },
+    {
+      "source": "/english/polymorphism/",
+      "destination": "/polymorphism/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/accessing-static-members/",
+      "destination": "/static-members/accessing-static-members/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/accessing-static-members",
+      "destination": "/static-members/accessing-static-members/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/static-blocks-initializer-logic/",
+      "destination": "/static-members/static-initialization/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/static-blocks-initializer-logic",
+      "destination": "/static-members/static-initialization/",
+      "permanent": true
+    },
+    {
+      "source": "/static-members/static-blocks-initializer-logic/",
+      "destination": "/static-members/static-initialization/",
+      "permanent": true
+    },
+    {
+      "source": "/static-members/static-blocks-initializer-logic",
+      "destination": "/static-members/static-initialization/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/static-methods/",
+      "destination": "/static-members/static-methods/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/static-methods",
+      "destination": "/static-members/static-methods/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/static-variables/",
+      "destination": "/static-members/static-variables/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/static-variables",
+      "destination": "/static-members/static-variables/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members/",
+      "destination": "/static-members/",
+      "permanent": true
+    },
+    {
+      "source": "/english/static-members",
+      "destination": "/static-members/",
+      "permanent": true
+    },
+    {
+      "source": "/english",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/english/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/french/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
+  ]
+}

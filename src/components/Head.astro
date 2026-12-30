@@ -1,0 +1,43 @@
+---
+import Default from '@astrojs/starlight/components/Head.astro';
+
+const { entry, siteTitle } = Astro.locals.starlightRoute;
+const baseSite = Astro.site ?? Astro.url.origin;
+const pageUrl = new URL(Astro.url.pathname, baseSite).href;
+const homeUrl = new URL('/', baseSite).href;
+const ogImageUrl = new URL('/images/og-default.png', baseSite).href;
+const isHome = Astro.url.pathname === '/';
+
+const jsonLd = isHome
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: siteTitle,
+      url: homeUrl,
+      description: entry.data.description,
+    }
+  : {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: entry.data.title,
+      description: entry.data.description,
+      url: pageUrl,
+      inLanguage: 'en',
+      isPartOf: {
+        '@type': 'WebSite',
+        name: siteTitle,
+        url: homeUrl,
+      },
+    };
+---
+
+<Default {...Astro.props} />
+<meta property="og:image" content={ogImageUrl} />
+<meta name="twitter:image" content={ogImageUrl} />
+<meta name="theme-color" content="#0175c2" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="alternate" type="text/plain" title="LLMs index" href="/llms.txt" />
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+<script>
+  import '../scripts/dart-runner';
+</script>

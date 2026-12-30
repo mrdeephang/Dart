@@ -1,0 +1,80 @@
+---
+title: "Installing Dart"
+description: "Install the Dart SDK on Windows, macOS, or Linux and verify your setup with dart --version."
+sidebar:
+  order: 1
+---
+import { Tabs, TabItem, Aside } from '@astrojs/starlight/components';
+
+This guide walks through installing the Dart SDK on Windows, macOS, and Linux so you can compile and run Dart programs locally.
+
+## Prerequisites
+
+- An active internet connection
+- Terminal / command prompt access (with admin or `sudo` privileges where required)
+
+## Install the Dart SDK
+
+<Tabs>
+  <TabItem label="macOS">
+    Install Dart cleanly using [Homebrew](https://brew.sh/):
+
+    ```bash
+    brew tap dart-lang/dart
+    brew install dart
+    ```
+
+    To upgrade Dart later:
+
+    ```bash
+    brew upgrade dart
+    ```
+  </TabItem>
+  <TabItem label="Windows">
+    The fastest way to install Dart on Windows is with **Chocolatey** or by downloading the SDK archive directly:
+
+    **Option A, Chocolatey (Admin PowerShell):**
+    ```powershell
+    choco install dart-sdk
+    ```
+
+    **Option B, Manual Archive:**
+    1. Download the latest Windows SDK zip from the [Dart SDK archive](https://dart.dev/get-dart/archive).
+    2. Extract it to a permanent folder such as `C:\Dart`.
+    3. Open **Edit the system environment variables**, select **Environment Variables**, edit **Path**, and add `C:\Dart\dart-sdk\bin`.
+    4. Open a fresh terminal window so the updated `PATH` takes effect.
+  </TabItem>
+  <TabItem label="Linux (Debian/Ubuntu)">
+    Set up Google's signed apt repository and install the `dart` package:
+
+    ```bash
+    sudo apt-get update && sudo apt-get install -y apt-transport-https wget gpg
+    wget -qO- https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo gpg --dearmor -o /usr/share/keyrings/dart.gpg
+    echo 'deb [signed-by=/usr/share/keyrings/dart.gpg arch=amd64] https://storage.googleapis.com/download.dartlang.org/linux/debian stable main' | sudo tee /etc/apt/sources.list.d/dart_stable.list
+    sudo apt-get update && sudo apt-get install -y dart
+    ```
+
+    Add Dart's pub bin directory to your shell profile if you install global CLI packages:
+
+    ```bash
+    export PATH="$PATH:/usr/lib/dart/bin:$HOME/.pub-cache/bin"
+    ```
+  </TabItem>
+</Tabs>
+
+## Verify Your Installation
+
+Run the following command in a new terminal to confirm Dart is ready:
+
+```bash
+dart --version
+```
+
+<Aside type="tip">
+  If you already installed the **Flutter SDK**, Dart comes bundled inside it, so you do not need a separate Dart SDK installation unless you want standalone CLI tooling.
+</Aside>
+
+## Next Steps
+
+- Run your first program in [Basic Program](/introduction/basic-program/)
+- Explore community packages on [pub.dev](https://pub.dev/)

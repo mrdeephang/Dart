@@ -1,98 +1,57 @@
-# Dart Dev Documentation
+# Learn Dart Documentation
 
-`dart-dev` is a Hugo-based documentation website for learning Dart and Flutter fundamentals through structured tutorials.
-
-The site includes:
-
-- English and French content trees
-- Topic-based sections (Introduction, Collections, Async, OOP, File Handling, Flutter, and more)
-- Custom branding assets (logo, touch logo, favicon)
-- Static output ready for CDN/static hosting
+Interactive documentation website for learning Dart and Flutter fundamentals, built with [Astro](https://astro.build/) and [Starlight](https://starlight.astro.build/), and configured for zero-config static hosting on [Vercel](https://vercel.com/).
 
 ## Tech Stack
 
-- [Hugo](https://gohugo.io/) static site generator
-- Markdown content in `content/`
-- Theme/config-driven rendering via Hugo templates
-- Additional CSS/JS in `assets/` and `static/`
+- **Framework:** Astro 5 + Starlight
+- **Syntax Highlighting & Interactive Code:** Expressive Code + on-demand DartPad (`<dart-runner>`) for runnable browser snippets
+- **Search:** Pagefind static full-text search
+- **SEO & AI Discovery:** Automatic canonical URLs, OpenGraph & `TechArticle` JSON-LD metadata, XML sitemap (`/sitemap-index.xml`), `/robots.txt`, `/llms.txt`, and `/llms-full.txt`
+- **Hosting & Redirects:** Vercel static Edge deployment with permanent `301` redirects in `vercel.json`
 
 ## Project Structure
 
-- `content/english/` and `content/french/`: documentation source content
-- `assets/`: processed assets (CSS, JS, Sass, examples)
-- `static/`: static files copied as-is
-- `templates/configuration/`: language/site configuration templates
-- `public/`: generated site output (build artifact)
-- `hugo.toml`: Hugo site-level config
+- `src/content/docs/`: Markdown & MDX documentation lessons ordered by curriculum topic
+- `src/plugins/dart-runner-plugin.mjs`: Expressive Code plugin wrapping ```` ```dart live ```` blocks with the interactive DartPad bar
+- `src/scripts/dart-runner.ts`: Custom `<dart-runner>` element for lazy-loading DartPad embeds on demand
+- `src/components/Head.astro`: SEO OpenGraph, JSON-LD, and script injection
+- `src/pages/llms.txt.ts` & `src/pages/llms-full.txt.ts`: LLM-friendly curriculum endpoints
+- `src/styles/custom.css`: Dart theme palette and DartPad runner styles
+- `public/`: Static assets (`favicon.png`, `apple-touch-icon.png`, `images/og-default.png`)
+- `vercel.json`: Security headers, asset caching, and legacy URL `301` redirects
 
-## Run Locally
+## Local Development
 
-### 1. Install Hugo
-
-Install Hugo Extended (recommended) and verify:
-
-```bash
-hugo version
-```
-
-### 2. Start the development server
-
-From the repository root:
+Install dependencies and start the Astro dev server:
 
 ```bash
-hugo server
+npm install
+npm run dev
 ```
 
-Hugo will print a local URL (commonly `http://localhost:1313`) with live reload enabled.
-
-## Build for Production
-
-Generate the static site into `public/`:
+## Production Build & Type Check
 
 ```bash
-hugo
+npm run check
+npm run build
+npm run preview
 ```
 
-Optional clean build:
+Build output is emitted to `dist/` (gitignored).
 
-```bash
-hugo --cleanDestinationDir
-```
+## Authoring Lessons
 
-## Content Authoring
+- Add or edit `.md` / `.mdx` pages under `src/content/docs/<section>/`.
+- Include `title`, `description`, and `sidebar: { order: N }` in frontmatter.
+- Mark browser-runnable Dart programs with ```` ```dart live title="main.dart" ```` to enable the **Run in DartPad** button; keep `dart:io`, isolates, and external package examples as standard blocks (`title="main.dart (Dart VM / CLI)"`).
 
-- Add or edit docs under:
-  - `content/english/...`
-  - `content/french/...`
-- Keep `_index.md` files organized by section to control navigation and ordering.
-- Use front matter fields consistently (`title`, `weight`, etc.) to maintain menu order and UX.
+## Deployment (Vercel)
 
-## Branding and UI Assets
+Connect this repository to Vercel:
 
-- Logo: `public/images/logo.png`
-- Touch logo: `public/images/logoTouch.png`
-- Favicon: `public/images/favicon.png`
-- Custom shortcuts/sidebar styling: `assets/css/shortcuts.css` and `static/css/shortcuts.min.css`
+1. Framework Preset: **Astro** (auto-detected)
+2. Build Command: `npm run build`
+3. Output Directory: `dist`
 
-## Deployment
-
-Because this is a static Hugo site, you can deploy `public/` to:
-
-- Cloudflare Pages
-- Netlify
-- Vercel
-- GitHub Pages
-- S3 + CloudFront
-
-Typical CI flow:
-
-1. Install Hugo
-2. Run `hugo`
-3. Publish `public/`
-
-## Notes
-
-- `public/` contains generated files and may change frequently.
-- If you update source content/config, rebuild the site before deployment.
-
-All rights reserved © 2026
+Vercel applies `vercel.json` automatically for security headers, caching, and legacy Hugo URL redirects.
