@@ -1,0 +1,318 @@
+---
+import DefaultSearch from '@astrojs/starlight/components/Search.astro';
+import { Icon } from '@astrojs/starlight/components';
+
+const isDev = import.meta.env.DEV;
+---
+
+{
+  isDev ? (
+    <dev-site-search class={Astro.props.class}>
+      <button
+        type="button"
+        data-open-modal
+        aria-label={Astro.locals.t('search.label')}
+        aria-keyshortcuts="Control+K"
+      >
+        <Icon name="magnifier" />
+        <span class="sl-hidden md:sl-block" aria-hidden="true">
+          {Astro.locals.t('search.label')}
+        </span>
+        <kbd class="sl-hidden md:sl-flex" style="display: none;">
+          <kbd>{Astro.locals.t('search.ctrlKey')}</kbd>
+          <kbd>K</kbd>
+        </kbd>
+      </button>
+
+      <dialog style="padding:0" aria-label={Astro.locals.t('search.label')}>
+        <div class="dialog-frame sl-flex">
+          <button type="button" data-close-modal class="sl-flex md:sl-hidden">
+            {Astro.locals.t('search.cancelLabel')}
+          </button>
+          <div class="dev-search-box">
+            <input
+              type="search"
+              data-dev-search-input
+              placeholder="Search Dart lessons (e.g. Isolates, Null Safety, Records)…"
+              autocomplete="off"
+            />
+            <div class="dev-search-results" data-dev-search-results />
+          </div>
+        </div>
+      </dialog>
+    </dev-site-search>
+  ) : (
+    <DefaultSearch {...Astro.props} />
+  )
+}
+
+{
+  isDev && (
+    <>
+      <script is:inline>
+        (() => {
+          const openBtn = document.querySelector('dev-site-search button[data-open-modal]');
+          const shortcut = openBtn?.querySelector('kbd');
+          if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+          const platformKey = shortcut.querySelector('kbd');
+          if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.userAgent)) {
+            platformKey.textContent = '⌘';
+            openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+          }
+          shortcut.style.display = '';
+        })();
+      </script>
+
+      <script>
+        interface DevSearchDoc {
+          title: string;
+          description: string;
+          url: string;
+          body: string;
+        }
+
+        class DevSiteSearch extends HTMLElement {
+          private docs: DevSearchDoc[] | null = null;
+
+          connectedCallback() {
+            const openBtn = this.querySelector<HTMLButtonElement>('button[data-open-modal]');
+            const closeBtn = this.querySelector<HTMLButtonElement>('button[data-close-modal]');
+            const dialog = this.querySelector<HTMLDialogElement>('dialog');
+            const frame = this.querySelector<HTMLElement>('.dialog-frame');
+            const input = this.querySelector<HTMLInputElement>('[data-dev-search-input]');
+            const resultsEl = this.querySelector<HTMLElement>('[data-dev-search-results]');
+            if (!openBtn || !closeBtn || !dialog || !frame || !input || !resultsEl) return;
+
+            const ensureDocs = async () => {
+              if (this.docs) return this.docs;
+              const res = await fetch('/_dev-search.json');
+              this.docs = (await res.json()) as DevSearchDoc[];
+              return this.docs;
+            };
+
+            const renderResults = async (query: string) => {
+              const q = query.trim().toLowerCase();
+              const docs = await ensureDocs();
+              if (!q) {
+                resultsEl.innerHTML =
+                  '<p class="dev-search-hint">Type a keyword to search across ' +
+                  docs.length +
+                  ' Dart &amp; Flutter lessons.</p>';
+                return;
+              }
+              const terms = q.split(/\s+/).filter(Boolean);
+              const scored = docs
+                .map((doc) => {
+                  const title = doc.title.toLowerCase();
+                  const desc = doc.description.toLowerCase();
+                  const body = doc.body.toLowerCase();
+                  let score = 0;
+                  for (const t of terms) {
+                    if (title.includes(t)) score += 10;
+                    else if (desc.includes(t)) score += 5;
+                    else if (body.includes(t)) score += 1;
+                    else return null;
+                  }
+                  return { doc, score };
+                })
+                .filter((x): x is { doc: DevSearchDoc; score: number } => x !== null)
+                .sort((a, b) => b.score - a.score)
+                .slice(0, 12);
+
+              if (scored.length === 0) {
+                resultsEl.innerHTML = `<p class="dev-search-hint">No lessons matched "${q.replace(/</g, '&lt;')}".</p>`;
+                return;
+              }
+
+              resultsEl.innerHTML = scored
+                .map(({ doc }) => {
+                  const snippet = (doc.description || doc.body.slice(0, 140)).replace(/</g, '&lt;');
+                  const title = doc.title.replace(/</g, '&lt;');
+                  return `<a class="dev-search-item" href="${doc.url}">
+                    <span class="dev-search-title">${title}</span>
+                    <span class="dev-search-desc">${snippet}</span>
+                  </a>`;
+                })
+                .join('');
+            };
+
+            const onClickOutside = (event: MouseEvent) => {
+              const target = event.target as HTMLElement | null;
+              if (target?.closest('a') || (target && !frame.contains(target))) {
+                dialog.close();
+              }
+            };
+
+            const openModal = async (event?: MouseEvent) => {
+              event?.stopPropagation();
+              dialog.showModal();
+              document.body.toggleAttribute('data-search-modal-open', true);
+              input.focus();
+              window.addEventListener('click', onClickOutside);
+              await renderResults(input.value);
+            };
+
+            openBtn.addEventListener('click', (e) => void openModal(e));
+            closeBtn.addEventListener('click', () => dialog.close());
+            dialog.addEventListener('close', () => {
+              document.body.toggleAttribute('data-search-modal-open', false);
+              window.removeEventListener('click', onClickOutside);
+            });
+            input.addEventListener('input', () => void renderResults(input.value));
+
+            window.addEventListener('keydown', (e) => {
+              if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+                e.preventDefault();
+                dialog.open ? dialog.close() : void openModal();
+              }
+            });
+          }
+        }
+
+        if (!customElements.get('dev-site-search')) {
+          customElements.define('dev-site-search', DevSiteSearch);
+        }
+      </script>
+
+      <style>
+        dev-site-search {
+          display: contents;
+        }
+        button[data-open-modal] {
+          display: flex;
+          align-items: center;
+          gap: 0.5rem;
+          border: 0;
+          background-color: transparent;
+          color: var(--sl-color-gray-1);
+          cursor: pointer;
+          height: 2.5rem;
+          font-size: var(--sl-text-xl);
+        }
+        @media (min-width: 50rem) {
+          button[data-open-modal] {
+            border: 1px solid var(--sl-color-gray-5);
+            border-radius: 0.5rem;
+            padding-inline-start: 0.75rem;
+            padding-inline-end: 0.5rem;
+            background-color: var(--sl-color-black);
+            color: var(--sl-color-gray-2);
+            font-size: var(--sl-text-sm);
+            width: 100%;
+            max-width: 22rem;
+          }
+          button[data-open-modal]:hover {
+            border-color: var(--sl-color-gray-2);
+            color: var(--sl-color-white);
+          }
+          button[data-open-modal] > :last-child {
+            margin-inline-start: auto;
+          }
+        }
+        button > kbd {
+          border-radius: 0.25rem;
+          font-size: var(--sl-text-2xs);
+          gap: 0.25em;
+          padding-inline: 0.375rem;
+          background-color: var(--sl-color-gray-6);
+        }
+        dialog {
+          margin: 0;
+          background-color: var(--sl-color-gray-6);
+          border: 1px solid var(--sl-color-gray-5);
+          width: 100%;
+          max-width: 100%;
+          height: 100%;
+          max-height: 100%;
+          box-shadow: var(--sl-shadow-lg);
+        }
+        dialog[open] {
+          display: flex;
+        }
+        dialog::backdrop {
+          background-color: var(--sl-color-backdrop-overlay);
+          backdrop-filter: blur(0.25rem);
+        }
+        .dialog-frame {
+          overflow: auto;
+          flex-direction: column;
+          flex-grow: 1;
+          gap: 1rem;
+          padding: 1rem;
+        }
+        button[data-close-modal] {
+          align-self: flex-end;
+          border: 0;
+          background: transparent;
+          color: var(--sl-color-text-accent);
+          cursor: pointer;
+          padding: 0.25rem 0.5rem;
+          font-size: var(--sl-text-sm);
+        }
+        @media (min-width: 50rem) {
+          dialog {
+            margin: 4rem auto auto;
+            border-radius: 0.5rem;
+            width: 90%;
+            max-width: 40rem;
+            height: max-content;
+            min-height: 15rem;
+            max-height: calc(100% - 8rem);
+          }
+          .dialog-frame {
+            padding: 1.5rem;
+          }
+        }
+        .dev-search-box {
+          display: flex;
+          flex-direction: column;
+          gap: 0.75rem;
+        }
+        input[data-dev-search-input] {
+          width: 100%;
+          padding: 0.75rem 1rem;
+          border-radius: 0.5rem;
+          border: 1px solid var(--sl-color-accent);
+          background: var(--sl-color-black);
+          color: var(--sl-color-white);
+          font-size: 1rem;
+          outline: none;
+        }
+        .dev-search-results {
+          display: flex;
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+        .dev-search-results :global(.dev-search-hint) {
+          color: var(--sl-color-gray-3);
+          font-size: 0.9rem;
+          margin: 0.5rem 0;
+        }
+        .dev-search-results :global(.dev-search-item) {
+          display: flex;
+          flex-direction: column;
+          gap: 0.25rem;
+          padding: 0.75rem 0.9rem;
+          border-radius: 0.5rem;
+          background: var(--sl-color-black);
+          border: 1px solid var(--sl-color-hairline);
+          text-decoration: none;
+        }
+        .dev-search-results :global(.dev-search-item:hover) {
+          border-color: var(--sl-color-accent);
+          background: var(--sl-color-accent-low);
+        }
+        .dev-search-results :global(.dev-search-title) {
+          color: var(--sl-color-white);
+          font-weight: 600;
+          font-size: 0.95rem;
+        }
+        .dev-search-results :global(.dev-search-desc) {
+          color: var(--sl-color-gray-3);
+          font-size: 0.85rem;
+          line-height: 1.4;
+        }
+      </style>
+    </>
+  )
+}
